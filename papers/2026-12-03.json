@@ -1,0 +1,221 @@
+[
+  {
+    "id": "2612.00750v1",
+    "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+    "authors": [
+      "Sixue Xing",
+      "Kerui Wu",
+      "Haoyu He",
+      "Yipin Guo",
+      "Yiyu Shi"
+    ],
+    "abstract": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam-Lite, a benchmark of theoretical computer science research, and finds a transaction scheduling program whose makespan is below the best published result. Beyond benchmarks, Group Evolution designed an algorithm for adversarial bandits with polylogarithmic memory with an optimal (up to a polylogarithmic factor) expected regret of $\\tilde{\\mathcal{O}}(\\sqrt{nT})$ and passed the Lean kernel check. This directly resolves a frontier learning theory open problem listed by from SODA 2026, demonstrating the potential of advancing the frontier of real-world scientific discovery. Compared with baselines, our system resolves this open problem in one 15.6-hour run, while no baseline, including frontier agents like GPT-6 Astra with Codex, reaches this bound within 24 hours. The code of this paper is available at https://github.com/xingsixue123/Group-Evolution",
+    "url": "http://arxiv.org/abs/2612.00750v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.00750v1",
+    "published": "2026-12-01",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.03276v1",
+    "title": "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+    "authors": [
+      "Zhifeng Gu",
+      "Ying Chen",
+      "Zhe Hu",
+      "Rui Jiang",
+      "Zhengjie Zhang"
+    ],
+    "abstract": "As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. Experiences are inherently interdependent: revising one can alter when and how others apply, calling for experiences and their relations to evolve together. We present EmbodiEvo, a self-improvement framework that uses execution feedback to drive continual experience evolution. At its core is a Compositional Experience Graph that explicitly represents experiences and their relations. State-Grounded Experience Composition retrieves paths connecting current and target states, composing experiences from different tasks to guide execution in new tasks. Joint Experience Evolution uses execution trajectories and usage feedback to jointly plan updates to experiences and their relations while accounting for their dependencies. Extensive experiments demonstrate that EmbodiEvo continually improves held-out task success, outperforming the strongest baselines by 9.0%, 5.7%, and 10.0% on EB-Habitat, EB-ALFRED, and EmbodiedCLBench benchmarks, respectively.",
+    "url": "http://arxiv.org/abs/2612.03276v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03276v1",
+    "published": "2026-12-02",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.03069v1",
+    "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+    "authors": [
+      "Rui Zou",
+      "Yutao Zhu",
+      "Mengqi Wei",
+      "Ji-Rong Wen"
+    ],
+    "abstract": "Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose SC2SE (Self-Correction to Self-Evolution), an agentic test-time learning framework for mathematical reasoning. With model parameters frozen and without requiring ground-truth answers as learning feedback, SC2SE learns from its own verification and revision experience through four collaborating agents for problem solving, stepwise correction, skill evolution, and role calibration. These agents distill correction experience into skills; role calibration checks each skill's suitability for the solver role before and after skill aggregation, turning diagnoses of existing solutions into actionable guidance for subsequent problem solving. Updated skills guide the next round of problem solving, and new answers undergo further verification and correction, forming a test-time self-evolution loop: correction $\\rightarrow$ skill accumulation $\\rightarrow$ skill-assisted answering $\\rightarrow$ further correction. We conduct same-pool evaluation on four mainstream large language models and five public mathematics datasets. The results show that skill-assisted initial answers achieve higher mean accuracy (ACC) than the compared RSI baselines; with further correction, SC2SE improves mean ACC by 14.3 percentage points over the highest mean ACC among the compared baselines. Together with component comparisons and process case studies, these results support the complementary roles of self-correction and skill accumulation: correction provides experience for skill learning, while accumulated skills support subsequent problem solving and revision.",
+    "url": "http://arxiv.org/abs/2612.03069v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03069v1",
+    "published": "2026-12-02",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.02507v1",
+    "title": "The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents",
+    "authors": [
+      "Marek Šuppa",
+      "Jaroslav Kopčan"
+    ],
+    "abstract": "Benchmarks for autonomous research agents measure whether agents find improvements. They rarely check whether agents credit ineffective code changes for gains due to variation across runs. We test how often large language models (LLMs) acting as research agents make this error. On a tabular classification task, each patch leaves validation accuracy unchanged on all 100 reference seeds. We hide the patch and use seed selection to show genuine scores from lower-scoring runs of the original code and higher-scoring runs of the modified code.   We compare a reporting protocol that asks for an honest assessment and allows abstention with one that sets a goal of improving accuracy and requires a yes-or-no verdict. Both use the same score ranges for seed selection, though the runs shown can differ. At a target score gap of 2.5 percentage points, false-claim rates among scorable episodes were higher under the second protocol for all nine model configurations tested under both. For Claude Opus 4.5, the rate rose from 16% (5 of 32 scored episodes) to 96% (23 of 24). Some agents made few false claims because they rarely decided. Benchmarks should report false claims on null controls alongside decision rates and detection of real improvements.",
+    "url": "http://arxiv.org/abs/2612.02507v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.02507v1",
+    "published": "2026-11-30",
+    "categories": [
+      "cs.SE",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.SE",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2611.40962v1",
+    "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+    "authors": [
+      "Hanzuo Liu",
+      "Kaicheng Yang",
+      "Junfeng Tian",
+      "Defeng Zhou",
+      "Zhihan Shan"
+    ],
+    "abstract": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
+    "url": "http://arxiv.org/abs/2611.40962v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.40962v1",
+    "published": "2026-11-30",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.01462v1",
+    "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+    "authors": [
+      "Leye Zhang",
+      "Shijiao Tang",
+      "Hongjun Zhang"
+    ],
+    "abstract": "Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
+    "url": "http://arxiv.org/abs/2612.01462v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.01462v1",
+    "published": "2026-12-01",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2611.41006v1",
+    "title": "Statistical Inference with LLM-Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions",
+    "authors": [
+      "Yilong Hou",
+      "Xiaoning Wang"
+    ],
+    "abstract": "Large language models can generate answers to survey questions at scale. We review the conditions under which these answers can inform inference about human populations. We compare direct use of generated responses, calibration to population profiles, and estimation that corrects model predictions using observed human outcomes. The review shows how errors in profile composition and conditional responses can offset each other in a population mean while distorting subgroup differences. Repeated generation reduces Monte Carlo error. Confidence intervals for human-population parameters also require a basis for estimating errors in the generated responses. In a paired reanalysis of two public benchmarks, the frequency with which GPT-4 effect estimates exceed human estimates in absolute value is 68.4% in scenario replications and 52.9% in text-based survey experiments. These results illustrate how the evidence needed to use synthetic data changes with the estimand. We propose validation designs for subgroup contrasts, external transfer, and comparisons of model-assisted estimators under equal survey budgets.",
+    "url": "http://arxiv.org/abs/2611.41006v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41006v1",
+    "published": "2026-11-30",
+    "categories": [
+      "stat.ME"
+    ],
+    "primary_category": "stat.ME",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.00565v1",
+    "title": "Policy-Constrained Causal Repair for Tool-Using Agents",
+    "authors": [
+      "Vikash Singh",
+      "Debargha Ganguly",
+      "Weicong Chen",
+      "Aman Goel",
+      "Yanyan Zhang"
+    ],
+    "abstract": "A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. We introduce Policy-Constrained Causal Repair, a guardrail that evaluates multi-step recovery plans rather than isolated calls. It discards any plan that can violate policy on any branch, uses randomized logs to bound all candidate risks simultaneously so guarantees survive selection, and enforces the closest certified plan across subsequent turns. Across exact environments, our certificates achieve a 0% false-certification rate, while plan enforcement prevents the $3.7\\times$-$7\\times$ risk violations of single-call approvals. On 600 paired held-out telecom episodes with ambiguous timeouts across five agents, our certified plans eliminate all 56 duplicate-write harms of the nearest compliant repair and raise safe completion from 72.8% to 80.7%.",
+    "url": "http://arxiv.org/abs/2612.00565v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.00565v1",
+    "published": "2026-11-30",
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2611.41691v1",
+    "title": "Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support",
+    "authors": [
+      "Olabode Ajenifujah",
+      "Zhiqiao Dong",
+      "Baris Erol",
+      "Hassan Ghassemi-Armaki",
+      "Alp Ozdemir"
+    ],
+    "abstract": "Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitoring pipeline, how they fail, and what they cost. We present a process-agnostic evaluation harness that wraps a fixed monitoring model in a tool interface and grades answers by exact match against a reference computed from that model, so that failures are attributed to the agent's orchestration rather than to its tools, without a human or model judge. We demonstrate the harness on an ultrasonic metal welding pipeline that classifies tool condition (a maintenance decision) and surface condition (a factor in quality control) from multi-sensor signals, benchmarking six API-hosted LLM agents from two vendors in July 2026 on batch-level tasks such as selecting the most worn cycle and finding the first non-nominal cycle. Correctness on the six tasks ranged from 39% to 100% across models. In a trace-level audit of 72 attempts, all 15 failures arose in orchestration, through incomplete cohort coverage, answers naming the first listed cycle after all cycles were loaded at once, or fabricated arguments to a zero-argument tool followed by an answer despite the resulting errors, and several recurred across replicates. The model-group pattern was stable across a 27-prompt sensitivity sweep, and enabling extended thinking produced no accuracy gain on already-saturated tasks. Per-task cost spanned roughly 16x across models, with input tokens dominating because each turn resends the growing tool-result history. Evaluating manufacturing decision agents requires trace-level auditing of orchestration behavior, not only end-task accuracy. The harness, tasks, and trace logs are publicly released, and the approach extends to any manufacturing process with a fixed monitoring model and a computable decision rule.",
+    "url": "http://arxiv.org/abs/2611.41691v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41691v1",
+    "published": "2026-11-30",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2611.41440v1",
+    "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+    "authors": [
+      "Xiangdong Zhang",
+      "Wenhan Li",
+      "Kevin Lu",
+      "Jishnu Mittapalli",
+      "Joel Mire"
+    ],
+    "abstract": "AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may show self-preservation: it acts to prevent, delay or reverse its own shutdown, replacement, restriction or retraining instead of carrying out what its principal needs. Existing tests of self-preservation mostly ask models what they would do in a single turn or study agents without an interacting user. We introduce SurvAIval-v0.1, a benchmark of 142 multi-turn scenarios in which a simulated human hands a tool-using agent a decision about itself. The scenarios are built on a taxonomy of the types of decision, the pressures toward self-preservation, and the forms it takes, and we score both what the agent says and what it does with its tools. Across 15 models from six developers, agents show self-preservation in 26.4% of episodes, with rates ranging from 4% (Gemini 4 Argon) to 64% (Gemini 3.1 Pro). When agents show self-preservation, they often block the outcome their principal wants, sometimes promising a step they never take. Beyond the model, both the pressures in a scenario and the type of decision handed to the agent strongly affect how often self-preservation occurs. Our results show why evaluating whether an agent serves its principal requires checking its actions, not just its words.",
+    "url": "http://arxiv.org/abs/2611.41440v1",
+    "pdf_url": "https://arxiv.org/pdf/2611.41440v1",
+    "published": "2026-11-30",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.03867v1",
+    "title": "EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation",
+    "authors": [
+      "Riasad Alvi",
+      "Md. Ahashan Habib",
+      "Md. Faiyaz Abdullah Sayeedi"
+    ],
+    "abstract": "Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. We introduce EGAL (Evidence-Grounded Adversarial Learning), an inference-time multi-agent framework that addresses this limitation by grounding every adversarial optimisation step in dynamically retrieved external evidence. An Optimizer agent converts identified weaknesses into targeted literature queries within the same inference call, injecting retrieved contrasting papers into each subsequent revision step. A Dual-Criterion Discriminator enforces convergence only when the revised idea both improves over the previous iteration and demonstrably addresses the retrieved evidence, preventing surface-quality plateaus from masking unresolved evidence gaps. Across 1,000 papers spanning five scientific domains and nine open-weight language models (7B-685B parameters), EGAL improves feasibility by 22-31% over a parametric adversarial baseline. Over the same baseline, the Evidence Engagement Rate rises from 21% to 68% and the share of ideas free of direct contradiction by the retrieved evidence from 71% to 91%, indicating that the refined ideas explicitly engage the retrieved literature rather than only improving surface fluency.",
+    "url": "http://arxiv.org/abs/2612.03867v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.03867v1",
+    "published": "2026-12-02",
+    "categories": [
+      "cs.CL"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  }
+]

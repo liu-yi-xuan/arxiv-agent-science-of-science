@@ -24,6 +24,36 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-03
+
+**11 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Agentic Group Evolution For Frontier Scientific Discovery](http://arxiv.org/abs/2612.00750v1) | Sixue Xing, Kerui Wu, Haoyu He et al. | We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machin... |
+| [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](http://arxiv.org/abs/2612.03276v1) | Zhifeng Gu, Ying Chen, Zhe Hu et al. | As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. |
+| [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](http://arxiv.org/abs/2612.03069v1) | Rui Zou, Yutao Zhu, Mengqi Wei et al. | Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. |
+| [The Placebo Improvement: Stress-Testing False Claims by Autonomous Research Agents](http://arxiv.org/abs/2612.02507v1) | Marek Šuppa, Jaroslav Kopčan | Benchmarks for autonomous research agents measure whether agents find improvements. They rarely check whether agents credit ineffective code changes for gains due to variation across runs. |
+| [InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research](http://arxiv.org/abs/2611.40962v1) | Hanzuo Liu, Kaicheng Yang, Junfeng Tian et al. | Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within... |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction](http://arxiv.org/abs/2612.01462v1) | Leye Zhang, Shijiao Tang, Hongjun Zhang | Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a fr... |
+| [Statistical Inference with LLM-Generated Synthetic Survey Data: A Review of Methods, Challenges, and Future Directions](http://arxiv.org/abs/2611.41006v1) | Yilong Hou, Xiaoning Wang | Large language models can generate answers to survey questions at scale. We review the conditions under which these answers can inform inference about human populations. |
+| [Policy-Constrained Causal Repair for Tool-Using Agents](http://arxiv.org/abs/2612.00565v1) | Vikash Singh, Debargha Ganguly, Weicong Chen et al. | A tool call can follow every policy rule and still cause harm. After a payment times out, an authorized retry can charge the customer twice. |
+| [Orchestration reliability and failure modes of tool-using LLM agents for manufacturing decision support](http://arxiv.org/abs/2611.41691v1) | Olabode Ajenifujah, Zhiqiao Dong, Baris Erol et al. | Large language model (LLM) agents that call external tools are increasingly proposed for manufacturing decision support, yet little is known about how reliably they orchestrate an existing monitori... |
+| [SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents](http://arxiv.org/abs/2611.41440v1) | Xiangdong Zhang, Wenhan Li, Kevin Lu et al. | AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing thei... |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](http://arxiv.org/abs/2612.03867v1) | Riasad Alvi, Md. Ahashan Habib, Md. Faiyaz Abdullah Sayeedi | Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. |
+
 ### 📅 2026-12-02
 
 *No new papers found today.*
