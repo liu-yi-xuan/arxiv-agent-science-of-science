@@ -24,6 +24,60 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-04
+
+**25 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning](http://arxiv.org/abs/2612.05065v1) | Ruiyi Yang, Du Yin, Lihuan Li et al. | LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. |
+| [EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents](http://arxiv.org/abs/2612.03276v1) | Zhifeng Gu, Ying Chen, Zhe Hu et al. | As environments and task demands change, previously useful experience may become less effective, requiring embodied agents to continually evolve their stored experience. |
+| ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](http://arxiv.org/abs/2612.04648v1) | Malia Morgan, Jimin Mun, Faeze Brahman et al. | Scientists across disciplines are increasingly interested in leveraging scientific AI agents for accelerating discovery and automating research. |
+| [From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning](http://arxiv.org/abs/2612.03069v1) | Rui Zou, Yutao Zhu, Mengqi Wei et al. | Recent advances in self-correction (SC) and recursive self-improvement (RSI) offer new ways to improve large language models' reasoning. |
+| [Copanion: Towards a Trustworthy Autonomous Research Agent](http://arxiv.org/abs/2612.04936v1) | Xiaohe Bo, Ruifeng Hu, Jianxun Lian et al. | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages](http://arxiv.org/abs/2612.05742v1) | Yuxiang Wei, Sherry Ruan, Liwei Jiang et al. | Peer review committees rely on independent reviewers to catch different weaknesses and correct one another. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration](http://arxiv.org/abs/2612.04801v1) | Ishrat Jahan Eliza, Arleth Salinas, Zhimin Li et al. | Scientists face major visualization challenges with increasingly massive and complex datasets that reach terabytes or petabytes, which demand custom infrastructure, substantial computational power,... |
+| [EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation](http://arxiv.org/abs/2612.03867v1) | Riasad Alvi, Md. Ahashan Habib, Md. Faiyaz Abdullah Sayeedi | Large language models have shown promise in automating research ideation, yet their quality is fundamentally constrained by the frozen parametric knowledge encoded during pre-training. |
+| [ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning](http://arxiv.org/abs/2612.05939v1) | Ziwei Yan, Yunkai Dang, Tianyu Ding et al. | Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. |
+| [Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics](http://arxiv.org/abs/2612.03471v1) | Xin Li, Yuchen Xie, Hao Jiang et al. | Video generators can render a convincing bouncing ball, but its motion rarely follows the prompt. Recent agents simulate the motion first and have a generator render it, but none checks the deliver... |
+| [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](http://arxiv.org/abs/2612.04820v1) | Xiaotong Yu, Joshua Y. Kim, HaeJin Lee et al. | Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. |
+
+#### 📊 Computational Science of Science
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit](http://arxiv.org/abs/2612.04593v1) | Azanzi Jiomekong, Sören Auer | This position paper argues that: "scholarly communication should transition from static PDFs to Scientific World Models (SWMs)." Recent advances in foundation models have significantly improved the... |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [CADAgentBench: Benchmarking LLM Agents on End-to-End Mechanical Engineering Workflows](http://arxiv.org/abs/2612.06015v1) | Jiale Liu, Guanguan Ke, Shaokun Zhang et al. | Large language model (LLM) agents show strong promise for automating mechanical part development, from reading drawings and standards to computer-aided design and physics simulation. |
+| [Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures](http://arxiv.org/abs/2612.05836v1) | Xing Gao, Jiantong Chen, Zihou Zhu et al. | Completing a manipulation sequence does not guarantee wet-lab task success: an agent may still spill a reagent, miss a target mass, or overshoot a titration endpoint. |
+| [GameStation: Benchmarking Multimodal Agents on Long-Horizon Modern Games](http://arxiv.org/abs/2612.05164v1) | Xiaoran Shang, Zhenyu Wu, Zonglin Li et al. | Advancements in multimodal large language models (MLLMs) have sparked growing interest in their ability to perform long-horizon agentic tasks, with an increasing demand for rigorous evaluation of f... |
+| [How to Create a Benchmark: Benchmark Best Practices in the Agentic Era](http://arxiv.org/abs/2612.05127v1) | Josip Vrdoljak, Manuj Garg, Akash Singh et al. | Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. |
+| [BankGateBench: A Regulation-Grounded Benchmark for Human Escalation in Banking Agents](http://arxiv.org/abs/2612.04538v1) | Abdalla Mohamed, Ahmed Abdelmoneim, Shahir Daya et al. | LLM-based agents are being deployed in banking workflows that can act on customer accounts, from payments and disputes to mortgage servicing and fee management. |
+| [Shell or Screen? Benchmarking Personal Assistant Agents on a Computer in Use](http://arxiv.org/abs/2612.04217v1) | Kangjia Zhao, Chenglong Li, Xingwei Qu et al. | We consider a personal assistant agent that works on the same computer as its user. A request states only part of what the user means. |
+| [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments](http://arxiv.org/abs/2612.04464v1) | Yingpeng Ma, Yifei Leng, Yixin Huang et al. | Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordin... |
+| [PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation](http://arxiv.org/abs/2612.03735v1) | Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling et al. | Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. |
+| [Who's Asking? A Role-Conditioned Benchmark for Operational Reasoning in Enterprise Agents](http://arxiv.org/abs/2612.03696v1) | Trishala Jayesh Ahalpara, Jesica Bauer | Enterprise agent benchmarks test whether a model can execute the work by opening an incident, routing it, closing it, but delegating judgment raises a harder question: can a model read the state of... |
+| [DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution](http://arxiv.org/abs/2612.03266v1) | Ziqian Wang, Jinli Suo | In clinical practice, a physician's primary cognitive work is deciding which tests to order and which evidence to acquire: every diagnostic order encodes a clinical hypothesis. |
+| [ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?](http://arxiv.org/abs/2612.03381v1) | Suping Sun, Yelin Chen, Fanjin Zhang et al. | Whether coding agents can reliably reproduce published research remains unclear. Evaluating this ability requires jointly verifying faithful experimental execution and result validity under resourc... |
+| [MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness](http://arxiv.org/abs/2612.05041v1) | Beiduo Chen, Muxi Chen, Wenyu Jiang et al. | Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act. |
+| [The 48 Laws of LLM Power: Benchmarking and Mitigating Machiavellian Agent Advice](http://arxiv.org/abs/2612.02409v1) | Maciej Besta, Robert Gerstenberger, Iris Zoder et al. | Large language models (LLMs) increasingly act as strategic advisers in social and professional settings, creating a safety risk poorly captured by benchmarks focused on direct model-to-user manipul... |
+
 ### 📅 2026-12-03
 
 **11 new papers found**
