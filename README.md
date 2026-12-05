@@ -24,6 +24,32 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-05
+
+**7 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning](http://arxiv.org/abs/2612.05065v1) | Ruiyi Yang, Du Yin, Lihuan Li et al. | LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. |
+| ["Alongside us and not against us": Scientists on How Scientific AI Agents Can be Developed Responsibly](http://arxiv.org/abs/2612.04648v1) | Malia Morgan, Jimin Mun, Faeze Brahman et al. | Scientists across disciplines are increasingly interested in leveraging scientific AI agents for accelerating discovery and automating research. |
+| [Copanion: Towards a Trustworthy Autonomous Research Agent](http://arxiv.org/abs/2612.04936v1) | Xiaohe Bo, Ruifeng Hu, Jianxun Lian et al. | Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages](http://arxiv.org/abs/2612.05742v1) | Yuxiang Wei, Sherry Ruan, Liwei Jiang et al. | Peer review committees rely on independent reviewers to catch different weaknesses and correct one another. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration](http://arxiv.org/abs/2612.04801v1) | Ishrat Jahan Eliza, Arleth Salinas, Zhimin Li et al. | Scientists face major visualization challenges with increasingly massive and complex datasets that reach terabytes or petabytes, which demand custom infrastructure, substantial computational power,... |
+| [ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning](http://arxiv.org/abs/2612.05939v1) | Ziwei Yan, Yunkai Dang, Tianyu Ding et al. | Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. |
+| [MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data](http://arxiv.org/abs/2612.04820v1) | Xiaotong Yu, Joshua Y. Kim, HaeJin Lee et al. | Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. |
+
 ### 📅 2026-12-04
 
 **25 new papers found**

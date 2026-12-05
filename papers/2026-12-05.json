@@ -1,0 +1,147 @@
+[
+  {
+    "id": "2612.05065v1",
+    "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+    "authors": [
+      "Ruiyi Yang",
+      "Du Yin",
+      "Lihuan Li",
+      "Hao Xue",
+      "Flora D. Salim"
+    ],
+    "abstract": "LLM agents perform web and tool tasks through dependent actions, where an early error can redirect subsequent execution. Recovering requires deciding what to revise, what to retain, and how to continue within the remaining budget. We present EDGAR (Experience- and Graph-guided Agent Recovery), a framework for adaptive recovery with a frozen language model. Successful and failed training episodes guide a verifier in diagnosing the current trajectory and provide reusable approaches for continuation. An execution dependency graph supplies revision candidates and relevant history, while a persistent fact ledger preserves gathered knowledge across recovery attempts. A learned controller combines the diagnosis, remaining budget, and previous recovery outcomes to select guided continuation, rollback, restart, or reflective restart. Alternative recovery branches executed from a common training prefix provide both supervision for scope selection and reusable episode experience. Across six benchmarks with matched per-episode budgets, EDGAR achieves the highest average success among the evaluated methods. Its memories and controller transfer across model backbones, and measured runtime places it on the evaluated accuracy--latency frontier.",
+    "url": "http://arxiv.org/abs/2612.05065v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.05065v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.04648v1",
+    "title": "\"Alongside us and not against us\": Scientists on How Scientific AI Agents Can be Developed Responsibly",
+    "authors": [
+      "Malia Morgan",
+      "Jimin Mun",
+      "Faeze Brahman",
+      "Sarah K. Dreier",
+      "Maarten Sap"
+    ],
+    "abstract": "Scientists across disciplines are increasingly interested in leveraging scientific AI agents for accelerating discovery and automating research. However, approaches to AI agents' responsible (i.e., safe and ethical) development and use remain disconnected from scientists' actual practices, narrowly scoped to particular fields and failure types, and focused on current rather than emerging capabilities. To begin addressing this gap between interest and consensus on appropriate implementation, we conducted semi-structured interviews with $N=17$ scientists across the natural, applied, and social sciences, examining (1) field-specific responsible research practices, (2) current AI use, (3) desired agent use cases and their risks and impacts, (4) approaches to agent evaluation and guidelines, and (5) expectations for the future of AI agents and the role of human researchers. We observe both explicit and implicit research norms, including practices around human participants, publication, and collaboration. Responsible AI use varies across researchers and fields, with notable instances of deliberate non-adoption and disagreement. Participants anticipated risks, including agent errors and long-term impacts ranging from wasted resources to deskilling, while also identifying beneficial uses (which are contingent on rigorous validation), including large-scale data processing, coding, and automating repetitive work. Scientists also described expectations for concrete safeguards, including task-specific unit tests and guardrails against mis-attribution and plagiarism. Outlooks on the future of AI-enabled science were divided, ranging from excitement to existential concern. We conclude with practical implications for developing and deploying current and future scientific AI agents in ways that build trust and empower scientific communities.",
+    "url": "http://arxiv.org/abs/2612.04648v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04648v1",
+    "published": "2026-12-02",
+    "categories": [
+      "cs.HC"
+    ],
+    "primary_category": "cs.HC",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.04936v1",
+    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "authors": [
+      "Xiaohe Bo",
+      "Ruifeng Hu",
+      "Jianxun Lian",
+      "Haotian Li",
+      "Ji Zhu"
+    ],
+    "abstract": "Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficiently validated findings. Their expanding research trajectories also make it difficult for researchers to assess progress, scrutinize evidence, and intervene effectively. To address these challenges, we propose three core principles for Trustworthy Auto-Research: Self-Improvement, Auditability, and Human Agency. Guided by these principles, we introduce Copanion, an AI research agent that combines autonomous exploration with effective, intermittent human participation. Copanion integrates experience-driven method evolution, structured evidence contracts, and interactive Generative-UI Reports, alongside proactive and reactive human steering and budget-aware execution. Across open-ended scientific research, ML engineering, and LLM post-training tasks, Copanion improves paper-review scores by 7.0% over the strongest baseline, develops recommender models surpassing human-designed SOTA and Codex-developed methods, and achieves 25% higher reasoning accuracy than Codex on post-training. Evidence audits show greater artifact completeness with 51.7% fewer file reads per claim than the best baseline, while case studies demonstrate how human steering corrects goal drift and renews stalled exploration. Copanion provides a practical foundation for trustworthy autonomous research, uniting sustained scientific progress with auditable evidence and human agency.",
+    "url": "http://arxiv.org/abs/2612.04936v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04936v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.05742v1",
+    "title": "Second Opinions or Echoes? Measuring Shared Errors Across LLM Peer Review Stages",
+    "authors": [
+      "Yuxiang Wei",
+      "Sherry Ruan",
+      "Liwei Jiang",
+      "Qizhen Lan",
+      "Jonas Mueller"
+    ],
+    "abstract": "Peer review committees rely on independent reviewers to catch different weaknesses and correct one another. We test whether this holds for panels of up to eight LLM reviewers from different model families. Across 1,404 submissions to six machine learning conferences (2021-2025), we compare against recorded human judgments from four stages: independent review, rebuttal, discussion, and area chair decision. Individual LLM scores agree with human reviewers as well as other humans, with Kimi K3 the strongest. Surprisingly, eight LLMs score papers only as well as 2.4-3.0 human reviewers: even pooled, they miss 33-47% of human-raised weaknesses, and their scoring errors are two to four times as correlated as human reviewers'. Through rebuttal, discussion, and the area chair's decision, the reviewers move together and their shared errors persist. We test six remedies, such as diversifying models, highlighting missed weaknesses, and discouraging conformity. None restores independent judgment while improving panel scoring. While current AI paper reviews are useful for surfacing concerns, we caution against relying on full-cycle LLM panel review to score papers without a human in the loop. We release our review traces, code, and human annotations of the weaknesses LLM reviews miss.",
+    "url": "http://arxiv.org/abs/2612.05742v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.05742v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.CL",
+      "cs.MA"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.04801v1",
+    "title": "NLtoInsight: A Multi-Agent Framework for Large Scale Scientific Data Exploration",
+    "authors": [
+      "Ishrat Jahan Eliza",
+      "Arleth Salinas",
+      "Zhimin Li",
+      "Aashish Panta",
+      "Alper Sahistan"
+    ],
+    "abstract": "Scientists face major visualization challenges with increasingly massive and complex datasets that reach terabytes or petabytes, which demand custom infrastructure, substantial computational power, and deep visualization expertise to transform into meaningful, explorable visualizations. To address this barrier, we propose a new framework, NLtoInsight, that provides a natural language interface, enabling non-visualization experts to explore complex, large-scale scientific data without writing a single line of code to handle the underlying computational and visualization complexity. NLtoInsight is designed as a multi-agent system that combines dataset context with empirical performance to automate insight generation from large-scale dataset exploration in a resource-constrained setting. We evaluate NLtoInsight on four scientific datasets ranging from gigabytes to petabytes, across 88 natural language queries, with various time budgets, using commodity hardware. Alongside, we conduct user studies with domain scientists and visualization experts. The results show that NLtoInsight's results are valid for 76.2\\% of key insights, compared with 56.4\\% for a single-agent ReAct baseline with the same inputs, while making estimated resource-fidelity trade-offs and limitations explicit through an inspectable workflow.",
+    "url": "http://arxiv.org/abs/2612.04801v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04801v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.MA"
+    ],
+    "primary_category": "cs.MA",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  },
+  {
+    "id": "2612.05939v1",
+    "title": "ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning",
+    "authors": [
+      "Ziwei Yan",
+      "Yunkai Dang",
+      "Tianyu Ding",
+      "Qi Fan",
+      "Wenbin Li"
+    ],
+    "abstract": "Cognitive science shows that human visual memory binds observations to their sources for reliable decisions. In recent years, multimodal large language models (MLLMs) have approached human visual reasoning ability, but processing high-resolution images remains challenging. Existing agent methods enhance the visual perception ability of MLLMs, and multi-agent systems further improve complex reasoning by splitting tasks and assigning them to specialized roles. However, as multi-agent interactions increase, the shared history grows longer without clear links between visual findings and reasoning conclusions. Inspired by cognitive science, we propose ESTA-Mem, an Event-Sourced, Typed, and Auditable Memory system that integrates interaction history into an evolving task state. Linked structures explicitly bind candidate answers to corresponding observations and verification records, while a memory agent proposes updates. Each agent receives these relations through a view tailored to its role, avoiding repeated reconstruction from mixed histories. This clarifies the current task state and next steps for each agent, making memory an active driver of multi-agent visual reasoning. We test our method on five high-resolution benchmarks. ESTA-Mem improves the baseline by 2.6 and 4.2 percentage points on V$^\\star$ and TreeBench, respectively, and outperforms the compared memory methods. Results show that memory organization itself matters, improving visual reasoning without stronger models or longer reasoning.",
+    "url": "http://arxiv.org/abs/2612.05939v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.05939v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  },
+  {
+    "id": "2612.04820v1",
+    "title": "MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data",
+    "authors": [
+      "Xiaotong Yu",
+      "Joshua Y. Kim",
+      "HaeJin Lee",
+      "Xumou Zhang",
+      "Corinne Caillaud"
+    ],
+    "abstract": "Wearable devices provide rich temporal data on Physical Activity (PA), yet translating this into actionable recommendations of healthier behaviours remains a challenging problem. Most existing approaches rely on aggregated metrics (e.g. daily step counts) that fail to identify opportunity windows within a user's daily routine. Furthermore, current approaches rarely integrate dietary intake, user context and practical constraints into the analysis. We present MARPA, a multi-agent Large Language Model (LLM) framework that combines temporal PA analysis, dietary intake and user context to generate personalised PA reports containing both descriptive analyses and actionable recommendations. By employing specialised agents, including an eXplainable AI (XAI)-driven temporal agent to interpret time-series patterns, MARPA transforms high-dimensional wearable and lifestyle data into recommendations grounded in the user's specific context. We evaluated MARPA with 20 PA experts across five agent configurations. Our results show that adding temporal PA analysis increased report quality by 11.3% over an aggregated metric baseline (Holm-adjusted p = .047), while the full multi-agent integration of temporal, dietary and context agents increased quality by 34.7% (Holm-adjusted p $<$ .001). These findings demonstrate the potential of multi-agent LLM frameworks to convert temporal data on PA, diet and user context into personalised recommendations for healthier PA behaviours.",
+    "url": "http://arxiv.org/abs/2612.04820v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.04820v1",
+    "published": "2026-12-03",
+    "categories": [
+      "cs.AI",
+      "cs.HC",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  }
+]
