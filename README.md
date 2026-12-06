@@ -24,6 +24,9 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-06
+
+*No new papers found today.*
 ### 📅 2026-12-05
 
 **7 new papers found**
