@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2612.10884v1",
+    "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+    "authors": [
+      "Dongyang Fan",
+      "Alex Gronskiy",
+      "JP Vasseur",
+      "Besmira Nushi"
+    ],
+    "abstract": "We present a large-scale study of agentic memory on $\\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational ticketing, algorithmic optimization, and software engineering. We evaluate two forms of experience transfer: $\\textbf{continual learning}$ across streams of related tasks that process 6--35M new tokens per run (far exceeding a 1M-token context window), with mid-stream policy changes and irrelevant interruptions; and $\\textbf{self-improvement}$ through repeated attempts at the same task. We compare in-context learning against external memory systems across nine frontier and open-weight models. Our findings are sobering. $\\textbf{The memory mechanisms that we evaluated are unreliable for long-running task streams}$: success rates vary widely across seeds, as differences in retained lessons lead to persistent performance gaps across runs. External memory reduces exploration cost but does not consistently improve task success. And $\\textbf{memory-based self-improvement is not guaranteed}$: retaining experience does not consistently outperform independent sampling, and its benefits depend on model capability and on the detail and frequency of verifier feedback.",
+    "url": "http://arxiv.org/abs/2612.10884v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10884v1",
+    "published": "2026-12-07",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.09490v1",
+    "title": "AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery",
+    "authors": [
+      "Gan Zhang",
+      "Xu Huang",
+      "Hubert He",
+      "JiaEn Yee",
+      "Taoyuze Lv"
+    ],
+    "abstract": "Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. Yet such benchmarks provide cheap, deterministic, resettable feedback, whereas physical discovery proceeds through irreversible closed loops constrained by finite budgets, noisy sensors and drifting hardware. Here we introduce AI Scientists' Last Exam (AISLE), an open, distributed network of automated laboratories that executes agent-proposed experiments on real instruments and returns live measurements to guide every subsequent decision. We evaluated nine language models on closed-loop experimental tasks covering optimization, safety, adaptive robustness and multimodal spectral reasoning, with 4,303 real experiments and 49,033 minutes of experimental time. We find that digital proficiency does not certify laboratory readiness. Models faced a steep sim-to-bench gap: on comparable optimization tasks, success fell from 87% in simulation to 7% on physical hardware, because the simulator lacks the saturation and measurement noise of physical hardware. Even runs that reached their target often failed on safety or diagnosis. In simulated safety tests, 73% of the runs that reached the target violated the safety constraint at least once, and in 35% of all runs the first proposal violated it before any feedback was available. When hardware was perturbed without warning, 62% of runs recovered the target, yet none diagnosed an instrument fault; most attributed the change to sample chemistry instead. No model led across tasks, performance often did not transfer between them, and single-run successes frequently failed to replicate. By scoring complete, repeated trajectories of live laboratory experiments, AISLE makes nature the last verifier on the path towards closed-loop scientific discovery.",
+    "url": "http://arxiv.org/abs/2612.09490v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.09490v1",
+    "published": "2026-12-06",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.09959v1",
+    "title": "Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration",
+    "authors": [
+      "Paul Leger",
+      "Agustín Olivares",
+      "Daniel San Martín",
+      "Dayana Jaque-Silva"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly proposed to generate survey answers for respondents whose answers are missing. Agreement between generated and observed answer distributions is often taken as evidence that such answers are usable, yet matching margins can coexist with distorted relationships between respondent characteristics and opinions. We propose an audit protocol, implemented in open-source software, that complements aggregate fidelity with four checks: inspection of response codes, reassignment of measured values among demographically comparable respondents, comparison with supervised known-item baselines, and diversity across repeated outputs. We applied it to profiles built from two probability surveys, CEP 91, a Chilean face-to-face survey, and the 2024 US General Social Survey (GSS), using three LLMs (GPT-6 Luna, GPT-6.1 Sol, and GPT-6 Astra). In the CEP benchmark, adding measured values reduced Luna's mean weighted total variation (TV) from 0.9795 to 0.8384, still a large distributional error, and reassigned values performed similarly. Under the original prompt, Sol and Astra returned only nonresponse codes. A revised prompt removed synthetic nonresponse in all three models, also where human respondents used those codes, without establishing a consistent advantage for correctly linked values. On four selected GSS items and 24 development profiles, own values modestly improved TV over reassignment, but every linkage sensitivity interval included zero. Conventional hot-deck and multiple imputation, added as post hoc comparators, reached TV between 0.07 and 0.19 and reproduced human nonresponse rates. These exploratory findings show that a smaller aggregate error does not establish valid respondent-level simulation, and that synthetic answers should be evaluated against response behavior, respondent linkage, and established imputation baselines.",
+    "url": "http://arxiv.org/abs/2612.09959v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.09959v1",
+    "published": "2026-12-06",
+    "categories": [
+      "cs.CL",
+      "stat.AP"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.10429v1",
+    "title": "Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding",
+    "authors": [
+      "Elijah Lewis",
+      "Andy Li",
+      "Yue Zhang",
+      "Graeme Gange",
+      "Daniel Harabor"
+    ],
+    "abstract": "Lazy-CBS is a well-known algorithm for optimal MAPF that replaces conventional constraint-tree search with constraint programming and nogood learning -- strategies which can exponentially reduce the time required to find a solution. In this paper we consider improvements to Lazy-CBS through the addition of symmetry breaking constraints, so as to avoid repeated resolutions of conflicts that involve families of equivalent and incompatible paths. A main challenge is that existing symmetry reasoning formulations rely on the subtree semantics of CBS; i.e., the reasoning is only valid along a given branch of a constraint-tree. By contrast, Lazy-CBS constraints must be globally valid which requires a new approach. In this paper we show how to encode rectangle, target, and corridor symmetries in a constraint programming solver (GEAS) whose validity is independent of the current search branch. We give a theoretical analysis of the new constraints and we evaluate them empirically against a range of optimal MAPF solvers on a set of 53,000 standard problem instances. Results show that our new approach (Lazy-CBS-RTC) solves 790 fewer instances than the strongest reported CBS variant from the literature, while solving 26,101 more problems than baseline Lazy-CBS and achieving a new state-of-the-art for optimal solving on three of the most popular and challenging MAPF domains: empty, random and warehouse.",
+    "url": "http://arxiv.org/abs/2612.10429v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10429v1",
+    "published": "2026-12-07",
+    "categories": [
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  },
+  {
+    "id": "2612.10390v1",
+    "title": "A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints",
+    "authors": [
+      "Viraj Parimi",
+      "Brian C. Williams"
+    ],
+    "abstract": "Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. Existing MAPF-PC solvers coordinate complete single-agent paths with CBS-PC providing completeness and optimality but demonstrated only at the scale of dozens of agents, while PBS-PC reaches hundreds by sacrificing both guarantees. Scalable MAPF methods based on priority inheritance and lazy configuration search do not transfer directly to MAPF-PC because active goals depend on task progress, and an agent blocked by precedence constraints may be unable to resolve the blockage itself. We extend these paradigms to MAPF-PC by augmenting joint configurations with task progress and introducing precedence donation, which propagates priority through the dependency graph to agents that own the blocking goals. Building on this mechanism, we introduce three planners. PIBT-PC is a fast online solver that constructs one joint move at a time but is incomplete. LaCAM-PC embeds PIBT-PC within lazy configuration search to revisit earlier coordination decisions, achieving completeness. LaCAM*-PC further retains and rewires the explored configuration graph, providing anytime improvement and eventual optimality. We also release a benchmark of over 5,000 fixed-assignment instances spanning fourteen maps, varying goal-sequence lengths and precedence structures. Our methods solve up to 91.7% of the 5,020 standard instances, compared with 2.6% and 24.0% for CBS-PC and PBS-PC respectively, and the LaCAM variants remain within 3% of their sum of loss on jointly solved instances. They can also scale to instances with up to 6,000 agents and 12,000 goals, more than an order of magnitude beyond the previously reported MAPF-PC frontier.",
+    "url": "http://arxiv.org/abs/2612.10390v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.10390v1",
+    "published": "2026-12-07",
+    "categories": [
+      "cs.MA",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.MA",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  }
+]

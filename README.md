@@ -24,6 +24,30 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-08
+
+**5 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](http://arxiv.org/abs/2612.10884v1) | Dongyang Fan, Alex Gronskiy, JP Vasseur et al. | We present a large-scale study of agentic memory on $\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational t... |
+| [AI Scientists' Last Exam: Nature as the Last Verifier Towards Closed-Loop Discovery](http://arxiv.org/abs/2612.09490v1) | Gan Zhang, Xu Huang, Hubert He et al. | Artificial intelligence (AI) now excels on dry-lab benchmarks, raising expectations that AI scientists can design and run real experiments. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](http://arxiv.org/abs/2612.09959v1) | Paul Leger, Agustín Olivares, Daniel San Martín et al. | Large language models (LLMs) are increasingly proposed to generate survey answers for respondents whose answers are missing. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding](http://arxiv.org/abs/2612.10429v1) | Elijah Lewis, Andy Li, Yue Zhang et al. | Lazy-CBS is a well-known algorithm for optimal MAPF that replaces conventional constraint-tree search with constraint programming and nogood learning -- strategies which can exponentially reduce th... |
+| [A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints](http://arxiv.org/abs/2612.10390v1) | Viraj Parimi, Brian C. Williams | Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. |
+
 ### 📅 2026-12-07
 
 *No new papers found today.*
