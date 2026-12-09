@@ -24,6 +24,31 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-09
+
+**6 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [OpticsLab: Can LLM Agents Run Laboratory Experiments?](http://arxiv.org/abs/2612.13082v1) | Hongjin Qian, Jingsong Gao, Lei Xiong et al. | Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Pro... |
+| [DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?](http://arxiv.org/abs/2612.10884v1) | Dongyang Fan, Alex Gronskiy, JP Vasseur et al. | We present a large-scale study of agentic memory on $\textbf{DejaVuBench}$, our new benchmark of six ultra-long-horizon task suites spanning data science, financial and API workflows, operational t... |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction](http://arxiv.org/abs/2612.13115v1) | Haolong Xiang, Jiayi Wan, Xiaolong Xu et al. | Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. |
+| [When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents](http://arxiv.org/abs/2612.11854v1) | Ajitabh Kumar | Single-turn reinforcement learning with verifiable rewards (RLVR) is the default recipe for post-training small tool-use agents after supervised fine-tuning (SFT) on distilled trajectories. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding](http://arxiv.org/abs/2612.10429v1) | Elijah Lewis, Andy Li, Yue Zhang et al. | Lazy-CBS is a well-known algorithm for optimal MAPF that replaces conventional constraint-tree search with constraint programming and nogood learning -- strategies which can exponentially reduce th... |
+| [A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints](http://arxiv.org/abs/2612.10390v1) | Viraj Parimi, Brian C. Williams | Multi-Agent Path Finding with Precedence Constraints (MAPF-PC) requires agents to visit ordered goal sequences while satisfying arbitrary acyclic dependencies among goals. |
+
 ### 📅 2026-12-08
 
 **5 new papers found**
