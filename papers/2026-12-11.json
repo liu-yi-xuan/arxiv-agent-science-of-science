@@ -1,0 +1,232 @@
+[
+  {
+    "id": "2612.13082v2",
+    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+    "authors": [
+      "Hongjin Qian",
+      "Jingsong Gao",
+      "Lei Xiong",
+      "Yuyang Hu",
+      "Guanting Dong"
+    ],
+    "abstract": "Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypothesis. Yet in experimental science a sound argument is not enough: answers must be won at the bench from noisy, imperfect instruments under a finite budget, and reported with an error bar that covers the truth. Moving evaluation from reasoning to hands-on experimentation, we introduce OpticsLab, an interactive benchmark testing whether LLM agents can run laboratory experiments. OpticsLab simulates tabletop optics through a fast four-layer forward-physics engine that covers geometric routing, wave propagation, light--matter interaction, and detection, while injecting six classes of real-world imperfections: fabrication tolerances, mount offsets, actuator backlash, thermal drift, detector noise, and irreversible optical damage. Spanning 20 laboratory topics grounded in published experiments, monographs, and metrology standards, the benchmark procedurally instantiates tasks under hidden physical states that serve directly as verifiable ground truth, enabling deterministic grading without an LLM judge. Expert protocols reviewed by optics specialists solve 92-100% of each topic's instances. We further validate the simulator against real laboratory data: calibrated on one measurement, it accurately predicts a second, held-out measurement. Evaluating 18 closed- and open-weight LLMs shows that running laboratory experiments remains far from solved: even the best-performing model we evaluated, Claude Opus-5.5, passes only around half of the tasks under strict calibration and scores zero when assembling complex setups from scratch on our hardest topic, while smaller open-weight models barely succeed at all.",
+    "url": "http://arxiv.org/abs/2612.13082v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.13082v2",
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.CE",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.15488v1",
+    "title": "On the science of autonomous research and discovery I",
+    "authors": [
+      "Tianze Jiang",
+      "Dayal Singh Kalra",
+      "Dhruva Karkada",
+      "Ethan Lake",
+      "Noam Levi"
+    ],
+    "abstract": "We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. We break down the performance of MARS into measurable quantities: (i) continual learning, (ii) idea diversity, and (iii) multiagent speedup. In the first installment of this series, we focus on both synthetic physics-style theoretical models and realistic experiments (frontier LLMs hill-climbing real optimization tasks in a simple harness loop). Our theoretical model allows us to measure the dependence of performance on details of the task and agent, monitor the idea diversity of solutions, and tune the task structure from fully sequential to fully parallelizable. We (empirically and theoretically) find that continual learning monotonically increases up to a certain time and compute scale, after which it saturates and switches to an extremal value behavior, where growth is driven by generation of novel ideas. Looking into where fresh ideas are generated, we define core diversity metrics that allow us to measure diversity collapse and cluster ideas into identifiable families. Finally, we characterize multiagent acceleration by a tradeoff between computational cost and time and show that compute efficiency and acceleration exhibit a power law scaling with the agent count. In our synthetic model, we find that a tuned single agent is almost always more compute efficient than a multiagent team, while the computational cost of acceleration from parallelization depends on the communication pattern, agent strategy, and the task.",
+    "url": "http://arxiv.org/abs/2612.15488v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15488v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.AI",
+      "cond-mat.dis-nn",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.13115v1",
+    "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
+    "authors": [
+      "Haolong Xiang",
+      "Jiayi Wan",
+      "Xiaolong Xu",
+      "Kun Yi",
+      "Lianyong Qi"
+    ],
+    "abstract": "Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or cross-task dependencies, thereby facilitating accurate extraction of information. However, existing graph-based prediction models employ fully connected graphs to model interactions, neglecting positional awareness and global semantics, which leads to the loss of fine-grained information and inaccurate dependency modeling. To address these limitations, we propose a novel Dual-Scale Graph Learning framework that enhances instance representations at both fine-grained and coarse-grained levels. At the fine-grained level, we introduce Neural Ordinary Differential Equations to model continuous positional dynamics, generating position-sensitive node representations that inject directionality and distance-awareness into the graph structure. Concurrently, an adaptive distance decay mechanism is designed to dynamically adjust connection strengths between nodes based on relation types, enabling precise modeling of spatial dependencies at various scales. At the coarse-grained level, we construct a global information prompt library using a Large Language Model (LLM) and employ a density-adaptive fusion strategy to dynamically balance local positional information with global semantic knowledge. Extensive experiments on four benchmark datasets demonstrate that our proposed framework outperforms state-of-the-art baselines, validating the effectiveness of our framework.",
+    "url": "http://arxiv.org/abs/2612.13115v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.13115v1",
+    "published": "2026-12-08",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.14970v1",
+    "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+    "authors": [
+      "Aswin Chandrasekaran"
+    ],
+    "abstract": "Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. We show that injecting just 3 to 8 layers deeper inside a frozen LLM is dramatically easier--both with zero gradients and under 2 USD of end-to-end distillation.   Stage 1 (zero gradients): Across four frozen 4-bit LLMs (Qwen3.5-4B/2B, Qwen3-4B, Llama-3.2-3B), closed-form Ridge regression fails at L=0 (6.7-23.3% QA) because token embeddings are a discrete lookup table, yet jumps to 76.7% spoken QA at L=3 of Qwen3.5-4B in 2.42 s on a laptop (p=3.5e-8), beating a 30-epoch L=0 MLP by +66.7 pp. Pure LibriSpeech audiobooks (0 TTS) yield 73.3% QA and 80.0% Word F1, with 0.0 pp QA drop at +10 dB pink noise.   Stage 2 (46 MB bridge): Wrapping frozen L=3 Ridge inside a 17.68M-parameter 12.5 Hz Conv+Transformer bridge and training with Text-Teacher Logit KL Distillation (~2.5 hrs on one L4 GPU, ~2 USD, ~35 hrs speech) beats an identical L=0 bridge by +50.0 pp Spoken BFCL-v3 Pass@1 (52.5% vs. 2.5%; 5.7x lower KL). Direct L=3 beats a full Whisper-turbo cascade on BFCL Function (77.1%) and Argument Accuracy (70.2%) while running 369 ms faster, and beats VoiceChat-11B by +19.5 pp Pass@1 / +26.0 pp Arg. Zero-Whisper-decoder Self-Echo raises 6-subset VoiceBench by +22.8 pp to 51.3% (100% AdvBench). Wrapped in macOS kernel VoiceProcessingIO AEC (100% bare-speaker barge-in recall vs. 0% for neural L=4 AEC), the full Pure-MLX agent runs locally in 3.15 GB MLX memory with async tool calling and no ASR decoder.",
+    "url": "http://arxiv.org/abs/2612.14970v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14970v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.SD",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.SD",
+    "our_category": "Research Workflow Agents"
+  },
+  {
+    "id": "2612.15352v1",
+    "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+    "authors": [
+      "Jiaji Deng",
+      "Hao Chen",
+      "Yue Wu",
+      "Zhaoyang Liu",
+      "Bolin Ding"
+    ],
+    "abstract": "Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. However, most existing embodied benchmarks evaluate only isolated tasks, neglecting continual human interaction, persistent physical state, and cross-day self-improvement.   To address this gap, we introduce Robot Daily Exam (RDE), a benchmark in which an agent works 10 consecutive workdays in each of six realistic workplaces: Home, Office, Hospital, Library, Restaurant, and Supermarket. Each workplace includes a stateful user simulator that models daily routines and human-robot collaboration. Agents must operate continuously across workdays and distill interactive feedback into reusable workspace notes and control code, which tests their ability to self-improve in physical environments.   We evaluate frontier multimodal large language models (MLLMs) using the same Codex harness. Our main findings are threefold: (1) In the low-level motor-only (motors) mode, GPT-6.2 Astra (31.7%) and GPT-6.2 Sol (31.5%) substantially outperform all other models (0.3%-6.6%), and the top five models all achieve positive cross-day gains (+1.9%-6.1%). (2) Cross-day memory yields consistent improvements across model tiers (+13.2%); keeping workplace constraints as hidden context lowers Day 1 scores relative to upfront disclosure, but interactive feedback drives richer workspace accumulation, and hidden context overtakes disclosed context on Days 6-10. (3) Using the user simulator as a verifier closely tracks physical verification in overall model rankings, yet systematically overestimates subtask completion, underscoring the need to decouple dialogue feedback from physical verification.",
+    "url": "http://arxiv.org/abs/2612.15352v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15352v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.15167v1",
+    "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+    "authors": [
+      "Harini Dandu",
+      "Varun Vankineni"
+    ],
+    "abstract": "Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical agents that process protected health information (PHI), ingest attacker-influenced content, and apply role- and context-dependent access policies. These systems are exposed to attacks through retrieval, identity ambiguity, workflow misuse, authorization bypass, indirect prompt injection, and multi-turn elicitation. Increasingly adaptive attackers target specific deployments and evolve based on the systems responses. Our position is that static benchmarks are necessary but structurally insufficient evidence of security posture for PHI-handling medical agents, and that these agents require dynamic evaluation, which tests them with adaptive attackers on the actual deployment and is refreshed as the system changes. Static benchmarks with fixed attackers miss adaptive attacks, those with generic targets miss deployment-specific attack pathways, and their scores decay through contamination. Regulations such as HIPAA, GDPR, and the EU AI Act, along with FDA lifecycle oversight, do not prescribe a test method, but do require continuing evidence that safeguards remain effective. Further, we propose an evaluation ladder that keeps static benchmarks as the baseline and applies dynamic evaluation to higher-risk PHI deployments, with the dual objective of low unauthorized disclosure and high authorized task completion.",
+    "url": "http://arxiv.org/abs/2612.15167v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.15167v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CY"
+    ],
+    "primary_category": "cs.CR",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.14354v1",
+    "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+    "authors": [
+      "Aryan Vijay Bhosale",
+      "Kaousheik Jayakumar",
+      "Harshit Rajgarhia",
+      "Akhil Pothanapalli",
+      "Ramani Duraiswami"
+    ],
+    "abstract": "Personal AI assistants must perceive and understand changes in their surroundings while interacting with them and simultaneously maintaining a conversation with the user. Existing benchmarks do not evaluate full-duplex audio-visual interaction in evolving environments where an assistant's actions shape subsequent events and task outcomes. We introduce DuplexWorld-Omni, a benchmark for real-time audio-visual full-duplex interaction comprising 360 three-stage tasks across five simulated environments: computer use, smart homes, Minecraft, pedestrian navigation and in-car assistance. Each task evaluates tool use across three stages and audio-visual perception through three cues that require agents to distinguish relevant events from distractors. We extend the $τ^2$-bench framework with streaming video and interactive simulated environments to evaluate audio-visual perception and tool use during ongoing conversations. The strongest audio-visual speech system, a closed cascaded baseline, completes all three task stages in only 31.7% of tasks, handles 49.0% of user audio cues and only 32.6% of positive visual cues. Through extensive evaluation across 9 systems over 1,133 hours of live audio-visual evaluation, we show that models struggle to perceive audio-visual cues and complete tasks while maintaining full-duplex interaction.",
+    "url": "http://arxiv.org/abs/2612.14354v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14354v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.SD"
+    ],
+    "primary_category": "cs.CV",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.13899v1",
+    "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+    "authors": [
+      "Zijian Zhang",
+      "Zhen Zeng",
+      "Zhongshu Gu",
+      "Sandeep Pisharody"
+    ],
+    "abstract": "Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a temporary software-development agent can produce persistent, safety-critical defects in autonomous physical systems, even when the generated programs complete their assigned tasks. Such defects can arise from tampered information encountered during development. Alternatively, discrepancies between development and adversarial deployment environments can also invalidate program assumptions, leading to unsafe robotic behavior. Existing works evaluate task completion, robotic model safety, or coding-agent security in software environments. However, they overlook how attacks during program development or physical deployment compromise the safety of autonomously executed robot programs.   We present CaP-Safe, an adversarial robustness benchmark with 11 manipulation tasks in Isaac Sim, each pairing a task objective with a physical safety-protected property grounded in ISO-12100. Each task is evaluated: under no attack, under the development attack (on textual context or simulated scene), and under the deployment attack (on its environment). Across eight agentic models from three providers, the mean safety score falls by 28% under development attacks and 32% under deployment attacks. We further find that attacked programs rarely carry their defects to a new embodiment, but pass them to a VLA policy through the training data they generate. Our findings demonstrate that task success does not guarantee physical safety, highlighting the need to evaluate robot safety throughout the development-to-deployment pipeline.",
+    "url": "http://arxiv.org/abs/2612.13899v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.13899v1",
+    "published": "2026-12-08",
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CR",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.12986v1",
+    "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+    "authors": [
+      "He Lu",
+      "Zhiren Gong",
+      "Fuyao Zhang",
+      "Tianbing Xia",
+      "Yufan Huang"
+    ],
+    "abstract": "Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence. Evaluating 17 models from nine providers, we find the failure lies in judgment, not grounding: grounding accuracy reaches 79% to 100% for most models, yet judgment accuracy stays at 45% to 62%. The dominant failure is over-escalation. Of the 17 models, the 16 that use the tools all label benign cases as anomalies, on a median of 87% of the benign controls, including the two most accurate. Given no evidence, all 17 abstain, yet given benign evidence the tool-using models escalate, treating the presence of a gap as the presence of an anomaly. Finally, two domain experts on the same cases make this mistake far less often. Our findings provide an empirical baseline for understanding and mitigating over-escalation, and we release MariBench for the development of agents with calibrated judgment.",
+    "url": "http://arxiv.org/abs/2612.12986v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.12986v1",
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.12320v1",
+    "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "authors": [
+      "Samuele Marro",
+      "Vittorio Rivabella",
+      "Marcello Politi",
+      "Samir Salman",
+      "Davide Crapis"
+    ],
+    "abstract": "Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine models incur economic loss even in genuine settings. Together, our results highlight the importance of studying the economic security of business agents as a distinct challenge, involving both failure to successfully accomplish business tasks and falling victim to adversarial business interactions.",
+    "url": "http://arxiv.org/abs/2612.12320v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.12320v1",
+    "published": "2026-12-08",
+    "categories": [
+      "cs.AI",
+      "cs.CR",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.14537v1",
+    "title": "Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification",
+    "authors": [
+      "Manuela Bergau",
+      "Moritz Lange",
+      "Rafet Sifa"
+    ],
+    "abstract": "As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. Existing tools can detect non-existent references, but they do not address claim-source mismatch when citations are real but misused. We benchmark citation-grounded claim verification with two settings: standard retrieval-augmented generation (RAG) and an agentic RAG variant with iterative tool-based retrieval. Across three datasets (FEVER, MMLongBench, and the scientific Error Detection dataset) and four LLMs, performance drops substantially with task complexity. Agentic retrieval is not universally better than standard RAG: with Gemma-4 31B the former is consistently better, but with Qwen3.6-35B-A3B and GPT-OSS 120B it is only better on the two more complex datasets. GPT 5.4-mini degrades except on Error Detection. Increasing retrieval depth does not reliably improve Macro-F1 on the harder datasets, indicating that quantity of evidence alone is not the limiting factor; distinguishing retrieval quality from evidence interpretation requires oracle-evidence experiments that we leave to future work. Overall, robust citation verification requires reliable retrieval, strict output control, and model-specific agent design.",
+    "url": "http://arxiv.org/abs/2612.14537v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.14537v1",
+    "published": "2026-12-09",
+    "categories": [
+      "cs.IR",
+      "cs.CL"
+    ],
+    "primary_category": "cs.IR",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  }
+]

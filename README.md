@@ -24,6 +24,36 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-11
+
+**11 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [OpticsLab: Can LLM Agents Run Laboratory Experiments?](http://arxiv.org/abs/2612.13082v2) | Hongjin Qian, Jingsong Gao, Lei Xiong et al. | Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Pro... |
+| [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1) | Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al. | We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction](http://arxiv.org/abs/2612.13115v1) | Haolong Xiang, Jiayi Wan, Xiaolong Xu et al. | Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. |
+| [Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents](http://arxiv.org/abs/2612.14970v1) | Aswin Chandrasekaran | Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work](http://arxiv.org/abs/2612.15352v1) | Jiaji Deng, Hao Chen, Yue Wu et al. | Large language models (LLMs) are increasingly deployed as robot-use agents that directly control physical robots. |
+| [Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents](http://arxiv.org/abs/2612.15167v1) | Harini Dandu, Varun Vankineni | Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. |
+| [DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks](http://arxiv.org/abs/2612.14354v1) | Aryan Vijay Bhosale, Kaousheik Jayakumar, Harshit Rajgarhia et al. | Personal AI assistants must perceive and understand changes in their surroundings while interacting with them and simultaneously maintaining a conversation with the user. |
+| [CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs](http://arxiv.org/abs/2612.13899v1) | Zijian Zhang, Zhen Zeng, Zhongshu Gu et al. | Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. |
+| [MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data](http://arxiv.org/abs/2612.12986v1) | He Lu, Zhiren Gong, Fuyao Zhang et al. | Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. |
+| [EconSecBench: Benchmarking the Economic Security of LLM Agents](http://arxiv.org/abs/2612.12320v1) | Samuele Marro, Vittorio Rivabella, Marcello Politi et al. | Agents entrusted with managing business operations are expected to act in the best interests of their companies. |
+| [Beyond Hallucinated References: A Benchmark of RAG and Agentic Approaches for Claim Verification](http://arxiv.org/abs/2612.14537v1) | Manuela Bergau, Moritz Lange, Rafet Sifa | As AI-assisted writing becomes common, checking whether cited sources truly support scientific claims is increasingly important. |
+
 ### 📅 2026-12-09
 
 **6 new papers found**
