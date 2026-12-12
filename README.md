@@ -26,6 +26,32 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 ### 📅 2026-12-12
 
+**7 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](http://arxiv.org/abs/2612.16358v1) | Yutong Li, Yong Yu, Jianqiao Yu | CFD agents can detect solver failures and incorrect simulation results, yet selecting an effective repair remains difficult when similar symptoms arise from different causes. |
+| [Open-Ended Autonomous Model Research for Recommendation Systems](http://arxiv.org/abs/2612.16576v1) | Ziqi Chen, Mohamed Hammad | We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation](http://arxiv.org/abs/2612.17071v1) | Tianyi Yang, Chenjin Wang, Zexuan Wen et al. | Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search](http://arxiv.org/abs/2612.17347v1) | Kartik Narayan, Tian Cao, Zhen Yang et al. | Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. |
+| [From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents](http://arxiv.org/abs/2612.16865v1) | Ziting Wang, Mengying Xu, Zheng Wang et al. | Data agents are increasingly deployed in enterprise analytical platforms, where they serve sustained workloads of queries over the data space. |
+| [EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents](http://arxiv.org/abs/2612.16826v1) | Nicholas Kluge Corrêa, Anna Höpfner, Aniket Sen | Benchmarks for tool-using agents should measure task performance, not fact recall, lenient grading, or luck with a working search engine. |
+| [Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter](http://arxiv.org/abs/2612.16433v1) | Jiaxuan Luo, Xiangxi Shi, Yingxin Jia et al. | Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. |
+
+### 📅 2026-12-12
+
 **4 new papers found**
 
 #### 🔬 AI Agents for Scientific Discovery
