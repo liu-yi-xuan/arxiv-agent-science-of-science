@@ -24,6 +24,24 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-12
+
+**4 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents](http://arxiv.org/abs/2612.16358v1) | Yutong Li, Yong Yu, Jianqiao Yu | CFD agents can detect solver failures and incorrect simulation results, yet selecting an effective repair remains difficult when similar symptoms arise from different causes. |
+| [Open-Ended Autonomous Model Research for Recommendation Systems](http://arxiv.org/abs/2612.16576v1) | Ziqi Chen, Mohamed Hammad | We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. |
+| [On the science of autonomous research and discovery I](http://arxiv.org/abs/2612.15488v1) | Tianze Jiang, Dayal Singh Kalra, Dhruva Karkada et al. | We present a framework designed to evaluate Multiagent Autonomous Research Systems (MARS), where an agent or a system of many agents hill-climb code optimization tasks. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents](http://arxiv.org/abs/2612.14970v1) | Aswin Chandrasekaran | Most Speech-LLMs inject audio features into the language model's input embeddings (layer L=0) and train over thousands of hours of speech. |
+
 ### 📅 2026-12-11
 
 **11 new papers found**
