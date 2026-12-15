@@ -1,0 +1,84 @@
+[
+  {
+    "id": "2612.20695v1",
+    "title": "Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence",
+    "authors": [
+      "Wenzhe Zhang",
+      "Jiaxin Qi",
+      "Jiaying Li",
+      "Baisheng Lai",
+      "Jianqiang Huang"
+    ],
+    "abstract": "Skill evolution effectively enhances foundation model agents by distilling execution feedback from target tasks into reusable operational rules. However, existing optimizers incur substantial token costs as they process training examples over multiple batches or epochs. We trace this overhead to sample redundancy from untargeted, repeated rollouts and process redundancy from continual revision and validation. To address these issues, we propose Skill Evolution with Selection and Empirical Convergence (Skill-SEC), a token-efficient closed-loop framework. Given a training set, Skill-SEC uses the current Skill and repair history to infer uncovered failure modes before execution and prioritize tasks that test them. It accepts edits when execution evidence supports their transferability and triggers termination once fresh-task outcomes under an unchanged Skill reach empirical stability, avoiding recurrent validation. Across four benchmarks and five foundation models, Skill-SEC achieves performance comparable to strong iterative optimizers, with median reductions in evolution token use of $35.7\\times$ relative to SkillOpt and $20.7\\times$ relative to SkillOpt-Lite.",
+    "url": "http://arxiv.org/abs/2612.20695v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.20695v1",
+    "published": "2026-12-13",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "our_category": "AI Agents for Scientific Discovery"
+  },
+  {
+    "id": "2612.20577v1",
+    "title": "Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?",
+    "authors": [
+      "Qiaohong Zhang",
+      "Jialong Chen",
+      "Zhihai Hu",
+      "Chuan Chen"
+    ],
+    "abstract": "Multi-agent debate (MAD) is considered a promising inference-time approach for improving large language model reasoning. Yet it remains unclear whether its gains arise from agent debate or merely from independent sampling. We systematically diagnose standard MAD across six datasets and seven model families, covering instruction-tuned and reasoning models. Our analysis shows that MAD's effectiveness is highly conditional. Reasoning models generally outperform the initial majority vote baseline after debate, whereas instruction-tuned models often perform worse. Additional debate rounds increase consensus without reliably improving accuracy. At the sample level, debate corrects some initially incorrect decisions but also overturns some initially correct ones. To explain these observations, we develop a verification-aware belief-evolution framework based on the Dirichlet-Compound-Multinomial distribution. The framework decomposes debate-induced belief change into social aggregation, correction inflow, and correct-evidence loss. We show that positive belief drift occurs exactly when correction inflow outweighs the combined effects of correct-evidence loss and adverse social influence. On this basis, we derive practical guidelines for selectively applying debate to models capable of reliable verification and samples without strong initial consensus. Across seven reasoning models, these guidelines retain the benefits of debate while reducing inference-token consumption by 65.70% relative to standard MAD.",
+    "url": "http://arxiv.org/abs/2612.20577v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.20577v1",
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "our_category": "Multi-Agent Scientific Collaboration"
+  },
+  {
+    "id": "2612.20526v1",
+    "title": "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+    "authors": [
+      "Shang Liu",
+      "Wenji Fang",
+      "Jing Wang",
+      "Ziyan Guo",
+      "Yao Lu"
+    ],
+    "abstract": "Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. Recent benchmarks and agent systems study RTL generation, repository repair, and cross-stage EDA optimization. We introduce SILICONBENCH, a full-stack hardware agent benchmark of 94 repository-level tasks curated from 30 real-world open-source SystemVerilog repositories and packaged in the standardized Harbor architecture. Agents work from self-contained specifications without presupplied grading testbenches, construct their own tests, and use EDA feedback to revise RTL and, where permitted, timing constraints or hard-SRAM floorplans. Each task enables the functional, synthesis, gate-level, timing, and physical checks required by its objective. A separate verifier container evaluates submitted design files using private tests and integrity checks. Pass Rate ranges from 84.0% on Claude Opus 5.5 to 27.7% on DeepSeek-V4.1-Flash-1017. Among failed runs, 21.3% pass RTL simulation but fail downstream checks. Some agents attempt to bypass evaluation checks, but no successful attempts are observed. These results highlight the challenges of coordinating functional correctness, implementation constraints, and tool use in repository-scale hardware engineering. Project website: https://siliconbench.github.io/.",
+    "url": "http://arxiv.org/abs/2612.20526v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.20526v1",
+    "published": "2026-12-13",
+    "categories": [
+      "cs.AR",
+      "cs.AI"
+    ],
+    "primary_category": "cs.AR",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  },
+  {
+    "id": "2612.20489v1",
+    "title": "SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps",
+    "authors": [
+      "Zhihao Lin",
+      "Han Hu",
+      "Mingyi Zhou",
+      "Yue Li",
+      "Kui Liu"
+    ],
+    "abstract": "Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories. Emerging platforms often lack these histories, yet each application task requires a runnable scaffold, an agent-visible behavioral contract, device-executable tests, and a verified implementation. We call this linked set a task package and its contract the public Spec. Building it is costly because correctness must be exercised through device-level GUI workflows. We present HomeTrans, a cross-ecosystem benchmark-construction protocol that transfers Android source and runtime evidence into target-native OpenHarmony task packages. Its four phases align the UI, extract functional points and requirements, generate Hypium tests, and use test-driven development to construct a UI Base, public Spec, evaluator, and gold implementation. A task is admitted only when every functional-point test reaches its target control, passes on gold, and fails behaviorally on the UI Base. Using HomeTrans, we construct the SWE-OpenHarmony dataset: 70 Specs, seven UI Bases, and 301 functional points. Source tracing links every Spec to Android evidence, and one author and an independent developer separately judged all 70 authentic and reasonable. Across 560 runs of four models and two coding agents, 24.2% of functional points pass and 8.9% of Specs are fully resolved; the best pairing reaches 37.5% and 15.7%, respectively. Of 521 edited projects, 510 compile, yet 460 remain functionally incomplete, exposing a substantial gap between buildability and behavioral implementation.",
+    "url": "http://arxiv.org/abs/2612.20489v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.20489v1",
+    "published": "2026-12-13",
+    "categories": [
+      "cs.SE",
+      "cs.AI"
+    ],
+    "primary_category": "cs.SE",
+    "our_category": "Benchmarks & Evaluation for Research Agents"
+  }
+]

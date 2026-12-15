@@ -24,6 +24,29 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-15
+
+**4 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](http://arxiv.org/abs/2612.20695v1) | Wenzhe Zhang, Jiaxin Qi, Jiaying Li et al. | Skill evolution effectively enhances foundation model agents by distilling execution feedback from target tasks into reusable operational rules. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?](http://arxiv.org/abs/2612.20577v1) | Qiaohong Zhang, Jialong Chen, Zhihai Hu et al. | Multi-agent debate (MAD) is considered a promising inference-time approach for improving large language model reasoning. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](http://arxiv.org/abs/2612.20526v1) | Shang Liu, Wenji Fang, Jing Wang et al. | Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. |
+| [SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps](http://arxiv.org/abs/2612.20489v1) | Zhihao Lin, Han Hu, Mingyi Zhou et al. | Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories. |
+
 ### 📅 2026-12-13
 
 *No new papers found today.*
