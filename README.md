@@ -24,6 +24,49 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-16
+
+**19 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Controlling False Discoveries via Auditing Scientific Agents](http://arxiv.org/abs/2612.23740v1) | Ziang Liu, Ryan Ye, Yuan Sui et al. | Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. |
+| [ExperienceCompiler: Grounding Agent Experience in Verified Instances](http://arxiv.org/abs/2612.22033v1) | Hongjun Xu, Jiaxin Bai | Agents that solve recurring tasks in stateful environments reuse past work as text rules, retrieved trajectories, or synthesized functions, but a reusable item is rarely kept linked to the executio... |
+| [BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity](http://arxiv.org/abs/2612.21547v1) | Jianshu She, Jiaxuan Chen, Anton Egorov et al. | LLM agents typically store learned experience as text, such as playbooks, skill libraries, or memories, and inject it into subsequent prompts for in-context learning. |
+| [Token-Efficient Agent Skill Evolution via Adaptive Experience Selection and Empirical Convergence](http://arxiv.org/abs/2612.20695v1) | Wenzhe Zhang, Jiaxin Qi, Jiaying Li et al. | Skill evolution effectively enhances foundation model agents by distilling execution feedback from target tasks into reusable operational rules. |
+| [An AI scientist for verifiable wireless communications research](http://arxiv.org/abs/2612.23943v1) | Yuan Guo, Zixiang Ren, Xianghao Yu et al. | Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Consensus Without Verification: When Does Multi-Agent Debate Outperform Majority Voting?](http://arxiv.org/abs/2612.20577v1) | Qiaohong Zhang, Jialong Chen, Zhihai Hu et al. | Multi-agent debate (MAD) is considered a promising inference-time approach for improving large language model reasoning. |
+| [Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination](http://arxiv.org/abs/2612.23458v1) | Liangqi Yuan, Jonah McFadden, Stanislav Ponomarev et al. | Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. |
+| [Requirements as Oracle: Agentic Exploration over Simulated Software for Acceptance Test Generation](http://arxiv.org/abs/2612.22161v1) | Fanyu Wang, Chetan Arora, Yonghui Liu et al. | Acceptance testing checks whether software behaves as its stakeholders intended and, like any testing, needs an oracle: a trustworthy reference for correct behaviour. |
+
+#### 📊 Computational Science of Science
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Mapping the interdisciplinary landscape of science: A topic-level investigation of disciplinary knowledge convergence](http://arxiv.org/abs/2612.23748v1) | Zhentao Liang, Nees Jan van Eck, Jin Mao et al. | Interdisciplinarity is a prominent feature of modern science, manifesting in problem-oriented research topics that transcend disciplinary boundaries. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](http://arxiv.org/abs/2612.22462v1) | Bingxian Wu, Zhounan Yu, Jin Bai et al. | Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing ... |
+| [Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach](http://arxiv.org/abs/2612.23640v1) | Zheren Zhu, Kento Tokuyama, Alisha Saboowala et al. | Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end reso... |
+| [Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic](http://arxiv.org/abs/2612.23324v1) | Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats et al. | AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. |
+| [CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities](http://arxiv.org/abs/2612.23203v1) | Anatoly Onishchenko, Alexander Borodin, Aleksandr I. Panov et al. | Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember what happened earlier, re... |
+| [RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents](http://arxiv.org/abs/2612.22586v1) | Wichinpong Park Sinchaisri, Nicholas Chen, Jiaming Guan | Identical losses on individual tests can conceal differences in how agents make decisions. Two schedulers can meet every deadline by doing jobs in different orders, yet only one may still do so whe... |
+| [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](http://arxiv.org/abs/2612.22551v1) | Anton Sokolov | An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. |
+| [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](http://arxiv.org/abs/2612.21946v1) | Yifei Li, Zhehao Yin, Jie Yan et al. | As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. |
+| [SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering](http://arxiv.org/abs/2612.20526v1) | Shang Liu, Wenji Fang, Jing Wang et al. | Modern chip design couples register-transfer level (RTL) behavior with downstream logic synthesis, timing, and physical implementation. |
+| [SWE-OpenHarmony: Benchmarking AI Coding Agents for Implementing OpenHarmony Apps](http://arxiv.org/abs/2612.20489v1) | Zhihao Lin, Han Hu, Mingyi Zhou et al. | Benchmarks on mature mobile platforms can recover executable tasks from applications and development histories. |
+| [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](http://arxiv.org/abs/2612.22564v1) | Zheng Jiang, Dongyu Chen, Rui Zhu et al. | Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. |
+
 ### 📅 2026-12-15
 
 **4 new papers found**
