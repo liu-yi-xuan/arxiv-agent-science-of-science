@@ -26,6 +26,25 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 ### 📅 2026-12-16
 
+**5 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Controlling False Discoveries via Auditing Scientific Agents](http://arxiv.org/abs/2612.23740v1) | Ziang Liu, Ryan Ye, Yuan Sui et al. | Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. |
+| [ExperienceCompiler: Grounding Agent Experience in Verified Instances](http://arxiv.org/abs/2612.22033v1) | Hongjun Xu, Jiaxin Bai | Agents that solve recurring tasks in stateful environments reuse past work as text rules, retrieved trajectories, or synthesized functions, but a reusable item is rarely kept linked to the executio... |
+| [BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity](http://arxiv.org/abs/2612.21547v1) | Jianshu She, Jiaxuan Chen, Anton Egorov et al. | LLM agents typically store learned experience as text, such as playbooks, skill libraries, or memories, and inject it into subsequent prompts for in-context learning. |
+| [An AI scientist for verifiable wireless communications research](http://arxiv.org/abs/2612.23943v1) | Yuan Guo, Zixiang Ren, Xianghao Yu et al. | Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](http://arxiv.org/abs/2612.24264v1) | Mingkang Zhang, Wenlei Xiao, Songyuan Xue | Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. |
+
+### 📅 2026-12-16
+
 **19 new papers found**
 
 #### 🔬 AI Agents for Scientific Discovery
