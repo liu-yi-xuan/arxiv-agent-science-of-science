@@ -24,6 +24,58 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-17
+
+**23 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Controlling False Discoveries via Auditing Scientific Agents](http://arxiv.org/abs/2612.23740v1) | Ziang Liu, Ryan Ye, Yuan Sui et al. | Scientific discovery agents can test hundreds of hypotheses on a single dataset, but the same agent typically decides what to report. |
+| [An AI scientist for verifiable wireless communications research](http://arxiv.org/abs/2612.23943v1) | Yuan Guo, Zixiang Ren, Xianghao Yu et al. | Automating wireless communications research requires mathematically and physically consistent models, realistic channel simulations, and verifiable results. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [An LLM agent harness for plan-execution question answering in STEP-NC-based CNC machining](http://arxiv.org/abs/2612.24264v1) | Mingkang Zhang, Wenlei Xiao, Songyuan Xue | Conversational machine monitoring lets operators query the data of computer numerical control (CNC) machine tools in natural language. |
+| [Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring](http://arxiv.org/abs/2612.25928v1) | Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang et al. | In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no sin... |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](http://arxiv.org/abs/2612.26870v1) | Justin Chih-Yao Chen, Zaid Khan, Joykirat Singh et al. | Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. |
+| [Collaborative Autonomy under Limited Communication: Planning, Reasoning, and Multi-Agent Coordination](http://arxiv.org/abs/2612.23458v1) | Liangqi Yuan, Jonah McFadden, Stanislav Ponomarev et al. | Teams of unmanned aerial vehicles (UAVs), ground robots, and autonomous vehicles increasingly undertake missions that no single agent can complete. |
+| [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](http://arxiv.org/abs/2612.25038v1) | Shovan Roy, Lopamudra Praharaj, Maanak Gupta | Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to enforce least-privilege access. |
+| [MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment](http://arxiv.org/abs/2612.24434v1) | Yongyao Wang, Ziqi Miao, Xie Yu et al. | Human mobility generation aims to synthesize realistic point-of-interest (POI) trajectories for individual users, which requires a model to capture both transferable mobility regularities and fine-... |
+
+#### 📊 Computational Science of Science
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Mapping the interdisciplinary landscape of science: A topic-level investigation of disciplinary knowledge convergence](http://arxiv.org/abs/2612.23748v1) | Zhentao Liang, Nees Jan van Eck, Jin Mao et al. | Interdisciplinarity is a prominent feature of modern science, manifesting in problem-oriented research topics that transcend disciplinary boundaries. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation](http://arxiv.org/abs/2612.22462v1) | Bingxian Wu, Zhounan Yu, Jin Bai et al. | Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing ... |
+| [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](http://arxiv.org/abs/2612.27086v1) | Qizhen Lan, Hang Zhang, Xiangchen Guan et al. | Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. |
+| [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](http://arxiv.org/abs/2612.26972v1) | Liang You, Jingzhuo Hu, Zhiyin Zhou et al. | Data-analysis agents are often evaluated by whether they execute code or complete a requested workflow. |
+| [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](http://arxiv.org/abs/2612.26760v1) | Haowen Hu, Liuxin Zhang, Hui Li et al. | Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. |
+| [Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation](http://arxiv.org/abs/2612.26529v1) | Vadim Liventsev, Arseny Kravchenko, Joey Orlando et al. | Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and ... |
+| [Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies](http://arxiv.org/abs/2612.26367v1) | Maximilian Leutschafft, Angela Dai | LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. |
+| [LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation](http://arxiv.org/abs/2612.26010v1) | Ruichao Mao, Teng Guo, Zhihao Liao et al. | Large language models are becoming personal agents that run everyday errands for one user over months. |
+| [Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents](http://arxiv.org/abs/2612.25837v1) | Raghavendra Thakur, Bhavya Thakur | A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. |
+| [AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents](http://arxiv.org/abs/2612.25601v1) | Saloni Garg, Amit Sagtani | Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. |
+| [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](http://arxiv.org/abs/2612.25122v1) | Weiye Hu, Baijun Chen, Zhangzheng Tu et al. | Foundation models enable embodied agents to improve through physical interaction by iteratively refining their own code, skills, or memory -- a capability known as recursive self-improvement (RSI). |
+| [Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory](http://arxiv.org/abs/2612.25039v1) | Andrew Ryan | A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. |
+| [CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities](http://arxiv.org/abs/2612.23203v1) | Anatoly Onishchenko, Alexander Borodin, Aleksandr I. Panov et al. | Deploying LLM-driven embodied agents in real homes requires more than following one-shot instructions in a clean-slate simulation: a useful household robot has to remember what happened earlier, re... |
+| [4DCodeArena: Benchmarking Coding Agents for Executable 4D World Modeling](http://arxiv.org/abs/2612.22564v1) | Zheng Jiang, Dongyu Chen, Rui Zhu et al. | Coding agents can now write executable programs that synthesize three-dimensional scenes and animations. |
+| [Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark](http://arxiv.org/abs/2612.22551v1) | Anton Sokolov | An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. |
+
 ### 📅 2026-12-16
 
 **5 new papers found**
