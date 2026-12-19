@@ -24,6 +24,44 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-19
+
+**14 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents](http://arxiv.org/abs/2612.27408v1) | Zijian Xu, Hongyu Chen, Tahmid Hussain et al. | Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases... |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents](http://arxiv.org/abs/2612.28010v1) | Hyunwoo Jung, Sieun Park, Minkyu Shim et al. | A multi-step tool-use LLM agent must end a step before any operation with an observation dependency: it cannot determine how it uses an intermediate result until it observes that result. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning](http://arxiv.org/abs/2612.26870v1) | Justin Chih-Yao Chen, Zaid Khan, Joykirat Singh et al. | Multi-agent reasoning often aggregates the answers from several large language model (LLM) agents by voting or by discussion. |
+| [Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs](http://arxiv.org/abs/2612.28783v1) | Qinglin Zeng, Jusheng Zhang, Luozhang Xu et al. | A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large spe... |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [EarthDataBench: Benchmarking LLM Agents for Long-Horizon Scientific Data Production](http://arxiv.org/abs/2612.29183v1) | Hao Chen, Zhe Jiang, Jun Zhu et al. | Transforming heterogeneous Earth data into reliable scientific products requires complex, labor-intensive processing, limiting the pace and scale of research. |
+| [FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation](http://arxiv.org/abs/2612.29424v1) | Qingle Liu, Chunyu Liu, Wenyi Li et al. | Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. |
+| [CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis](http://arxiv.org/abs/2612.29063v1) | Pengyuan Wang, Xutong Mu, Xiao Li et al. | Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by relia... |
+| [LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools](http://arxiv.org/abs/2612.28703v1) | Siqi Mai, Chao Bian, Baohan Mi et al. | As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open Web. |
+| [From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents](http://arxiv.org/abs/2612.28517v1) | Ruohan Xu, Anjie Xu, Leye Wang | Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. |
+| [Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems](http://arxiv.org/abs/2612.27806v1) | Shihao Weng, Jiongchi Yu, Yang Feng et al. | Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. |
+| [Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks](http://arxiv.org/abs/2612.27710v1) | Rohith Reddy Bellibatlu, Manpreet Singh, Rahul Joshi | Language-model coders that score research documentation are often validated against a few human labels. |
+| [BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI](http://arxiv.org/abs/2612.27086v1) | Qizhen Lan, Hang Zhang, Xiangchen Guan et al. | Radiologists read brain MRIs through a sequence of visual judgments across patient visits and synthesize their findings into a written report. |
+| [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](http://arxiv.org/abs/2612.26972v1) | Liang You, Jingzhuo Hu, Zhiyin Zhou et al. | Data-analysis agents are often evaluated by whether they execute code or complete a requested workflow. |
+| [DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents](http://arxiv.org/abs/2612.26760v1) | Haowen Hu, Liuxin Zhang, Hui Li et al. | Despite advances in visual grounding and multi-step task execution, GUI agents are commonly evaluated under pre-specified task requirements that remain fixed throughout execution. |
+
 ### 📅 2026-12-18
 
 **20 new papers found**
