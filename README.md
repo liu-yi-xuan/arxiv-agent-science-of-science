@@ -24,6 +24,51 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-22
+
+**16 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [How should experience act? Adaptive experience binding for agent self-evolution](http://arxiv.org/abs/2612.33228v1) | Boan Yang, Leming Shen, Yuanqing Zheng | Large language model (LLM) agents are increasingly used to handle complex real-world tasks. To reduce the effort of manually designing and optimizing agents, recent work explored agent self-evoluti... |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [When Tool-Using Agents Write After Verification](http://arxiv.org/abs/2612.34054v1) | Zehua Zhang, Han Zhang, Shiyuan Wang et al. | Once the required evidence is available, a tool-using agent can keep checking, submit the wrong update, or reach the target and fail to finish. |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Multi-agent co-design of numerical algorithms and scientific software](http://arxiv.org/abs/2612.33868v1) | Xujian Wang, Yuyang Wu, Zexuan Wei et al. | The range of phenomena accessible to numerical simulation depends on the methods available in scientific software and the scales at which they can be applied. |
+| [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](http://arxiv.org/abs/2612.35149v1) | Arnav Gudibande, Maksim Gaiduk, Jiayu Tang et al. | Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency const... |
+| [Socratic Elenchus-Inspired Multi-Agent Debate for Mitigating Hallucinations in Large Language Models](http://arxiv.org/abs/2612.33133v1) | Jiacheng Huang, Tao Han, Ning Yu et al. | Hallucination in large language models poses a substantial barrier to their reliable application in high-stakes engineering and decision-making domains. |
+| [Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems](http://arxiv.org/abs/2612.34994v1) | Yuqi Cheng, Boshuai Zhang, Yijin Li et al. | Effective collaboration in Large Language Model (LLM)-based multi-agent systems (MAS) requires communication that adapts to how agents can improve one another's evolving reasoning. |
+
+#### 📊 Computational Science of Science
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [BiblioVALOR: Bibliometric Data Cleaning, Analysis, and Interpretation with Built-In Validation in the Web Browser](http://arxiv.org/abs/2612.34500v1) | Anh-Duc Hoang | Bibliometric reviews rest on many analytic choices, such as how records from several databases are merged, which keywords enter a map, and which clustering resolution and random start are used. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Agentic AI in System Identification: An Extensive Benchmark Study](http://arxiv.org/abs/2612.35346v1) | Matteo Rufolo, Dario Piga, Marco Forgione | Agents based on large language models are increasingly used to automate scientific workflows, from literature review to experimentation and data analysis. |
+| [W3B: Recreating Legacy Enterprise Software to Benchmark Web Agents](http://arxiv.org/abs/2612.33378v1) | Borjan Sazdov, Stefan Krsteski | Many organizations continue to rely on legacy enterprise software, and it is unclear how well current web agents can navigate these systems. |
+| [FrontierAnimation: Benchmarking the Limits of Coding Agents on Complex 2D and 3D Animation Tasks](http://arxiv.org/abs/2612.33372v1) | Qihang Peng, Jiawen Qian, Chunjiang Ge et al. | Coding agents create editable animations via iterative code-render-inspect loops, yet sustaining coherent structural, causal, and cross-modal relations over time remains challenging. |
+| [GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents](http://arxiv.org/abs/2612.32926v1) | Fengxiang Wang, Yueying Li, Mingshuo Chen et al. | Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. |
+| [IMP-act: JAX-Accelerated Multi-Agent Reinforcement Learning Benchmarks for Scaling Infrastructure Management Planning](http://arxiv.org/abs/2612.32677v1) | Daniel Hettegger, Prateek Bhustali, Pablo G. Morato et al. | Infrastructure management planning (IMP) poses significant challenges for multi-agent reinforcement learning (MARL) due to the complexity of system-level interactions among components, large-scale ... |
+| [DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use](http://arxiv.org/abs/2612.32416v1) | Jingduo Pan, Kaidi Yang, Junfang Wang et al. | Recent advances in full-duplex speech models and computer-use agents have opened up new possibilities for continuous human-agent interaction. |
+| [BadPhoneAgent: Benchmarking and Jailbreaking Phone-Use Agents for Social Media Misuse](http://arxiv.org/abs/2612.34327v1) | Yiming Sun, Chunyu Hong, Mi Zhang | Phone-use agents operate mobile apps through native GUIs, giving them access to functions that social platforms rarely expose through public APIs, such as reporting. |
+| [QMemBench: Benchmarking Query-Conditioned Agent Memory for Personalized E-Commerce](http://arxiv.org/abs/2612.33267v1) | Jiaxuan Shen, Yupei Yang, Xuefeng Li et al. | Agent memory is essential for personalized e-commerce agents to reuse user preferences and constraints across interactions. |
+| [AgentForgetBench: A Benchmark for Deletion Granularity in Agent Memory](http://arxiv.org/abs/2612.33038v1) | Qingchuan Lyu, Qinyong Wang | Agent memories go stale as the world changes, and every deletion in a harness acts at an object (one fact), event (one message), or association (file or group) granularity. |
+
 ### 📅 2026-12-21
 
 *No new papers found today.*
