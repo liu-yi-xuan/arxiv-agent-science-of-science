@@ -24,6 +24,31 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-23
+
+**6 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents](http://arxiv.org/abs/2612.36782v1) | Guokai Chen, Haoran Li, Annan Li et al. | A game agent knows when it loses, but the outcome alone tells it little about which part of its code should change. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Learning to Surpass: Training Tool-Using Agents with Anchored Feedback](http://arxiv.org/abs/2612.36912v1) | John Gkountouras, Fengjun Wang, Angelantonio Castelli et al. | Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. |
+| [When Tool-Using Agents Write After Verification](http://arxiv.org/abs/2612.34054v1) | Zehua Zhang, Han Zhang, Shiyuan Wang et al. | Once the required evidence is available, a tool-using agent can keep checking, submit the wrong update, or reach the target and fail to finish. |
+| [OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information](http://arxiv.org/abs/2612.36504v1) | Li Yunfan, Yu Zhao, Jiatang Luo et al. | Large language model (LLM) agents have progressed from generating responses to making multi-step decisions, yet most planning frameworks assume complete information: participants are truthful and a... |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Multi-agent co-design of numerical algorithms and scientific software](http://arxiv.org/abs/2612.33868v1) | Xujian Wang, Yuyang Wu, Zexuan Wei et al. | The range of phenomena accessible to numerical simulation depends on the methods available in scientific software and the scales at which they can be applied. |
+| [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](http://arxiv.org/abs/2612.35149v1) | Arnav Gudibande, Maksim Gaiduk, Jiayu Tang et al. | Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency const... |
+
 ### 📅 2026-12-22
 
 **16 new papers found**
