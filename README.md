@@ -24,6 +24,59 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-24
+
+**24 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [A Lesson Is a Hypothesis: Gated Counterfactual Memory for Co-Evolving LLM Game Agents](http://arxiv.org/abs/2612.36782v1) | Guokai Chen, Haoran Li, Annan Li et al. | A game agent knows when it loses, but the outcome alone tells it little about which part of its code should change. |
+| [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1) | Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang | Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. |
+| [Judge Before You Reuse: Experience Management with Decision Models for LLM Agents](http://arxiv.org/abs/2612.38590v1) | Haoting Zhang, Te Xu, Heng-Yu Lee et al. | An agent built on a large language model (LLM) that runs recurring tasks accumulates a history of completed attempts, each checked by a verifier to get the feedback. |
+| [Memory as Program: Should Agents Run Their Experience Instead of Rereading It?](http://arxiv.org/abs/2612.38570v1) | Tianyi Tang, Yuyang Li, Jie-Jing Shao et al. | Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Learning to Surpass: Training Tool-Using Agents with Anchored Feedback](http://arxiv.org/abs/2612.36912v1) | John Gkountouras, Fengjun Wang, Angelantonio Castelli et al. | Training tool-using agents for planning is challenging when high-quality demonstrations exist only as final outcomes without the intermediate tool traces that produced them. |
+| [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](http://arxiv.org/abs/2612.39379v1) | Yaoxin Wu, Yue Yu, Hexiang Li et al. | Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and... |
+| [OPAL: Opponent-Aware Planning with Beliefs over Hidden Preferences for LLM Agents under Incomplete Information](http://arxiv.org/abs/2612.36504v1) | Li Yunfan, Yu Zhao, Jiatang Luo et al. | Large language model (LLM) agents have progressed from generating responses to making multi-step decisions, yet most planning frameworks assume complete information: participants are truthful and a... |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Hydra: Scaling Multi-Agent Reinforcement Learning for Research](http://arxiv.org/abs/2612.35149v1) | Arnav Gudibande, Maksim Gaiduk, Jiayu Tang et al. | Open-ended research is the next frontier for reasoning agents. On the live web, agents must navigate ambiguity, weigh conflicting evidence, and deeply investigate under tight cost and latency const... |
+| [InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation](http://arxiv.org/abs/2612.36803v1) | Rui Sun, Elizabeth Lui, Zehua Cheng et al. | Sharing reasoning traces lets large language model (LLM) agents transfer experience, but can reveal the private tasks behind them. |
+| [Emergent Communication Topologies from Local Reasoning Refinements in Multi-Agent Systems](http://arxiv.org/abs/2612.34994v1) | Yuqi Cheng, Boshuai Zhang, Yijin Li et al. | Effective collaboration in Large Language Model (LLM)-based multi-agent systems (MAS) requires communication that adapts to how agents can improve one another's evolving reasoning. |
+| [Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production](http://arxiv.org/abs/2612.38007v1) | Ahmed Elmokashfi, Stefano Costanzo | Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. |
+| [EvolveSPI: A Self-Recursive Multi-Agent Framework for Social Proactive Intelligence in Embodied Agents](http://arxiv.org/abs/2612.36417v1) | Kuofei Fang, Xinyi Che, Zheng Lian | Social Proactive Intelligence (SPI) is the capacity of embodied agents to transcend mere task completion, enabling them to perceive nuanced social contexts and act in accordance with social convent... |
+| [Learning Efficient Linguistic Protocols for Agent Communication](http://arxiv.org/abs/2612.39676v1) | Zheng Wei Lim, Ivan Titov | Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. |
+
+#### 📊 Computational Science of Science
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [AI and the Erosion of Self-Selection as a Social Norm in Science](http://arxiv.org/abs/2612.38415v1) | Yuhui Fang, Toby Handfield, Julian Garcia | How technology affects a community depends on the social norms it inherits, and these in turn affect what technology can do. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v1) | Jihyuk Byun, Jungmyung Wi, Geewook Kim | Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. |
+| [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](http://arxiv.org/abs/2612.39541v1) |  NextDuplex Team, Zheqian Chen, Jiaqiang Hong et al. | Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. |
+| [Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](http://arxiv.org/abs/2612.39366v1) | Jungmyung Wi, Jihyuk Byun, Geewook Kim | Users rarely name the tool they need. They write "take the hat off my cat," not "run object removal." An agent in a real service must map such a request to an action over a long tool list: call the... |
+| [See2Work: Benchmarking Working Agents in Realistic Visual Workspaces](http://arxiv.org/abs/2612.39200v1) | Zhen Fang, Xinyu Liu, Zhiming Zhang et al. | AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent res... |
+| [HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs](http://arxiv.org/abs/2612.38990v1) | Snehasis Mukhopadhyay, Basil Labib, Sai Sasank Y et al. | Does evaluation awareness cause language models to underperform? Strategic behaviour is an increasing concern in autonomous AI agents. |
+| [Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics](http://arxiv.org/abs/2612.38051v1) | Andrius Tamošiūnas | Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outp... |
+| [Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems](http://arxiv.org/abs/2612.37838v1) | Shrey Dubey, Moida Praneeth Jain, Kate M. Lubrano et al. | AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade sit... |
+| [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](http://arxiv.org/abs/2612.37610v2) | Geyi Fan, Yuji Wang, Yi Su et al. | When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. |
+| [MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents](http://arxiv.org/abs/2612.37049v1) | Jiahao Zeng, Meng Zhang, Ming Tang et al. | Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond ... |
+| [How Much of Agent-Benchmark Progress Is Certifiable?](http://arxiv.org/abs/2612.36344v1) | Ayan Chatterjee | Agent benchmarks are used both to build systems and to report them, so a reported gain is a gain after selection. |
+
 ### 📅 2026-12-23
 
 **6 new papers found**
