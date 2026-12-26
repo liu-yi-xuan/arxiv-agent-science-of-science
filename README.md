@@ -24,6 +24,47 @@ This repo auto-updates daily from ArXiv, tracking papers at the intersection of 
 
 <!-- DAILY_UPDATES_START -->
 
+### 📅 2026-12-26
+
+**17 new papers found**
+
+#### 🔬 AI Agents for Scientific Discovery
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work](http://arxiv.org/abs/2612.39769v1) | Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang | Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. |
+| [A fully autonomous ellipsometry AI scientist capable of scientific decision-making](http://arxiv.org/abs/2612.40791v1) | Ren Iwayama, Yuki Ikarashi, Naoki Kurokawa et al. | One of the hardest inverse problems in experimental science arises in spectroscopic ellipsometry, where analysis relies on time-consuming nonlinear regression guided by expert experience. |
+
+#### 📖 Research Workflow Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure](http://arxiv.org/abs/2612.41435v1) | Guanlin Mo, Kangke Cheng, Hu Ding | Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. |
+| [PeerEval: An Open Toolkit and Leaderboard for Ranking LLMs by Peer Review](http://arxiv.org/abs/2612.39779v1) | Liqiang Jing, Xinya Du | Large language models (LLMs) are increasingly evaluated by other LLMs, but a single judge brings its own preferences into the ranking, including a strong preference for its own answers. |
+| [Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents](http://arxiv.org/abs/2612.40924v1) | Yannick Limmer | Motivated by reports of tool-using agents acting without permission, we study why such failures can persist even when training rewards only compliant outcomes. |
+| [Coordinating Domain-Specialized LLM Agents for Multi-City Travel Planning](http://arxiv.org/abs/2612.39379v1) | Yaoxin Wu, Yue Yu, Hexiang Li et al. | Multi-city travel planning is a tightly coupled, multi-scale decision problem requiring mobility, accommodation, and activity choices to remain jointly feasible under temporal, spatial, budget, and... |
+
+#### 🧠 Multi-Agent Scientific Collaboration
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [AgentAgora: Evolving Perspectives through Multi-Agent Deliberation for Research Ideation](http://arxiv.org/abs/2612.39896v1) | Youngseung 'Noah' Jeon, Kat Limqueco, Benjamin Garcia et al. | Research ideation involves exploring alternative ways of framing, explaining, and investigating a problem. |
+| [GCL-MAD: Graph-Guided Conflict Localization for LLM Multi-Agent Debate](http://arxiv.org/abs/2612.41017v1) | Qiqi Wan, Jingyun Zhang, Hao Peng et al. | Multi-agent debate (MAD) has emerged as a promising paradigm for improving the reasoning capabilities of large language models. |
+| [MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing](http://arxiv.org/abs/2612.40565v1) | Li Wang, Yi Gao, Yasin Yazicioglu | Embodied navigation requires autonomous agents to perceive, reason, and act within unseen 3D environments, yet existing approaches either rely on pre-built maps without semantic understanding or op... |
+| [Learning Efficient Linguistic Protocols for Agent Communication](http://arxiv.org/abs/2612.39676v1) | Zheng Wei Lim, Ivan Titov | Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. |
+
+#### 🛠️ Benchmarks & Evaluation for Research Agents
+
+| Title | Authors | TLDR |
+|-------|---------|------|
+| [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](http://arxiv.org/abs/2612.40465v1) | Haotian Chen | Memory benchmarks for LLM agents test whether an assistant can remember what a user said, but rarely whether it may, and for how long. |
+| [AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents](http://arxiv.org/abs/2612.40235v1) | The Hieu Pham, Phuc Huynh, Long Quan Ton et al. | Voice agents powered by Large Audio Language Models (LALMs) have shown strong capabilities in spoken interaction. |
+| [Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict](http://arxiv.org/abs/2612.39754v2) | JiHyuk Byun, Jungmyung Wi, Geewook Kim | Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. |
+| [NextDuplex: A Three-Tier Benchmark for Real-World Chinese Contact-Center Voice Agents](http://arxiv.org/abs/2612.39541v1) |  NextDuplex Team, Zheqian Chen, Jiaqiang Hong et al. | Telephone customer-service agents operate over narrowband channels with background bystander speech, mid-utterance pauses, overlapping turns, and strict real-time latency budgets. |
+| [Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools](http://arxiv.org/abs/2612.39366v1) | Jungmyung Wi, Jihyuk Byun, Geewook Kim | Users rarely name the tool they need. They write "take the hat off my cat," not "run object removal." An agent in a real service must map such a request to an action over a long tool list: call the... |
+| [EvolvingResearch Benchmark: How Well Do Deep Research Agents Adapt to Evolving User Requirements?](http://arxiv.org/abs/2612.41016v1) | Xiangjin Hu, Shaoxiong Yang, Yibo Fan et al. | Users working with deep research agents may revise their requirements as research progresses, yet most existing benchmarks evaluate single-turn tasks with fixed requirements, leaving adaptation to ... |
+| [BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests](http://arxiv.org/abs/2612.40707v1) | Yixuan Tang, Yi Yang | Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. |
+
 ### 📅 2026-12-25
 
 **26 new papers found**
